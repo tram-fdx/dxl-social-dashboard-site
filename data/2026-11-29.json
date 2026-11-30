@@ -8,8 +8,8 @@
  },
  "windows": {
   "meta": "2026-10-31 → 2026-11-27",
-  "youtube": "2026-10-31 → 2026-11-27",
-  "linkedin": "2026-10-31 → 2026-11-27"
+  "youtube": "2026-11-01 → 2026-11-28",
+  "linkedin": "2026-10-30 → 2026-11-28"
  },
  "facebook": {
   "followers": 119,
@@ -563,7 +563,7 @@
   "subscribers_net_28d": 0,
   "videos": null,
   "views_28d": {
-   "v": 300,
+   "v": 299,
    "change_pct": null
   },
   "watch_time_hours": 0.3,
@@ -577,7 +577,7 @@
    },
    {
     "t": "Project 251 | The scaffold comes down on the western facade",
-    "views": 54,
+    "views": 51,
     "minutes": null
    },
    {
@@ -589,17 +589,17 @@
   "source": "YouTube Studio (Chrome on Mac)"
  },
  "linkedin": {
-  "source": "carried forward (no API token / CSV)",
-  "stale": true,
+  "source": "LinkedIn Page analytics (Chrome on Mac)",
+  "stale": false,
   "followers": 143,
-  "new_followers_28d": 4,
+  "new_followers_28d": 3,
   "impressions": {
-   "v": 863,
-   "change_pct": -32.4
+   "v": 702,
+   "change_pct": -50.1
   },
   "reactions": {
-   "v": 27,
-   "change_pct": -25
+   "v": 25,
+   "change_pct": -34.2
   },
   "comments": {
    "v": 0,
@@ -610,19 +610,32 @@
    "change_pct": null
   },
   "page_views": {
-   "v": 29,
-   "change_pct": -64.6
+   "v": 20,
+   "change_pct": -78
   },
   "unique_visitors": {
-   "v": 11,
-   "change_pct": -68.6
+   "v": 9,
+   "change_pct": -75
   }
  },
  "errors": [],
  "commentary": {
-  "vi": "fb_followers 119 → 119; fb_views 2682 → 2544; fb_interactions 99 → 93; fb_visits 258 → 261; ig_followers 53 → 54; ig_views 667 → 664; ig_reach 260 → 260; ig_interactions 25 → 25.",
-  "en": "fb_followers 119 → 119; fb_views 2682 → 2544; fb_interactions 99 → 93; fb_visits 258 → 261; ig_followers 53 → 54; ig_views 667 → 664; ig_reach 260 → 260; ig_interactions 25 → 25.",
-  "by": "template"
+  "vi": "So với 28 ngày trước, Facebook giảm mạnh: lượt xem −34,8%, tương tác −67,4%, lượt vào trang −60,1%. LinkedIn cũng giảm: hiển thị −50,1% (702), lượt xem trang −78%. Điểm sáng duy nhất là Instagram views +8,1% (664) và IG lên 54 follower; YouTube có 299 lượt xem trong 28 ngày.",
+  "en": "Against the prior 28 days, Facebook fell hard: views −34.8%, interactions −67.4%, page visits −60.1%. LinkedIn also dropped: impressions −50.1% (702) and page views −78%. The only bright spot is Instagram views +8.1% (664), with IG up to 54 followers; YouTube logged 299 views in 28 days.",
+  "by": "Claude (Mac)",
+  "rating": "bad",
+  "verdict_vi": "Hiệu quả social giảm rõ trên Facebook và LinkedIn; chỉ Instagram views còn tăng.",
+  "verdict_en": "Social performance fell clearly on Facebook and LinkedIn; only Instagram views are still growing.",
+  "actions_vi": [
+   "Facebook: đăng bài có người thật và câu hỏi cuối bài để kéo lại tương tác (−67,4%).",
+   "LinkedIn: ít bài hơn nhưng chất hơn, kể chuỗi tiến độ Project 251 để phục hồi hiển thị (−50,1%).",
+   "Instagram: nhân rộng định dạng đang tăng views (+8,1%) và thêm CTA để cải thiện tương tác (−54,5%)."
+  ],
+  "actions_en": [
+   "Facebook: post real people with a closing question to win back interactions (−67.4%).",
+   "LinkedIn: fewer, stronger posts, e.g. a Project 251 progress series, to recover impressions (−50.1%).",
+   "Instagram: repeat the formats lifting views (+8.1%) and add CTAs to fix interactions (−54.5%)."
+  ]
  },
  "commentary_input": {
   "report": "Social media",
@@ -637,9 +650,9 @@
     "ig_reach": 260,
     "ig_interactions": 25,
     "yt_subscribers": 8,
-    "yt_views_28d": 300,
+    "yt_views_28d": 299,
     "li_followers": 143,
-    "li_impressions": 863,
+    "li_impressions": 702,
     "change_pct_vs_prior_28d": {
      "fb_views": -34.8,
      "fb_viewers": -48.0,
@@ -651,10 +664,10 @@
      "ig_reach": -13.6,
      "ig_interactions": -54.5,
      "ig_profile_views": -33.3,
-     "li_impressions": -32.4,
-     "li_reactions": -25,
-     "li_page_views": -64.6,
-     "li_unique_visitors": -68.6
+     "li_impressions": -50.1,
+     "li_reactions": -34.2,
+     "li_page_views": -78,
+     "li_unique_visitors": -75
     }
    },
    "previous": {
@@ -692,7 +705,7 @@
   }
  },
  "notes": {
-  "vi": "fb_followers 119 → 119; fb_views 2682 → 2544; fb_interactions 99 → 93; fb_visits 258 → 261; ig_followers 53 → 54; ig_views 667 → 664; ig_reach 260 → 260; ig_interactions 25 → 25.",
-  "en": "fb_followers 119 → 119; fb_views 2682 → 2544; fb_interactions 99 → 93; fb_visits 258 → 261; ig_followers 53 → 54; ig_views 667 → 664; ig_reach 260 → 260; ig_interactions 25 → 25."
+  "vi": "So với 28 ngày trước, Facebook giảm mạnh: lượt xem −34,8%, tương tác −67,4%, lượt vào trang −60,1%. LinkedIn cũng giảm: hiển thị −50,1% (702), lượt xem trang −78%. Điểm sáng duy nhất là Instagram views +8,1% (664) và IG lên 54 follower; YouTube có 299 lượt xem trong 28 ngày.",
+  "en": "Against the prior 28 days, Facebook fell hard: views −34.8%, interactions −67.4%, page visits −60.1%. LinkedIn also dropped: impressions −50.1% (702) and page views −78%. The only bright spot is Instagram views +8.1% (664), with IG up to 54 followers; YouTube logged 299 views in 28 days."
  }
 }
