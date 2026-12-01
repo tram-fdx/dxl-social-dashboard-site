@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
  "site": "DX Living — social (Facebook / Instagram / YouTube / LinkedIn)",
- "provenance": "Read live in Chrome on Mac (Meta Business Suite insights, YouTube Studio, LinkedIn admin analytics) on 2026-12-01 ICT; Instagram profile page needs login so IG posts/following are null.",
+ "provenance": "Automated: Meta Graph API, YouTube Studio via Chrome on Mac, LinkedIn API or manual CSV (GitHub Actions, pipeline v1).",
  "window": {
   "vi": "28 ngày qua: 2/11 – 29/11/2026",
   "en": "Last 28 days: 2 Nov – 29 Nov 2026"
@@ -9,7 +9,7 @@
  "windows": {
   "meta": "2026-11-02 → 2026-11-29",
   "youtube": "2026-11-02 → 2026-11-29",
-  "linkedin": "2026-10-31 → 2026-11-29"
+  "linkedin": "2026-11-02 → 2026-11-29"
  },
  "facebook": {
   "followers": 119,
@@ -19,20 +19,20 @@
    "change_pct": -37.0
   },
   "viewers": {
-   "v": 159,
-   "change_pct": -30.9
+   "v": 401,
+   "change_pct": -46.7
   },
   "visits": {
    "v": 262,
    "change_pct": -60.1
   },
   "interactions": {
-   "v": 53,
-   "change_pct": -61.9
+   "v": 90,
+   "change_pct": -68.1
   },
   "video_3s": {
-   "v": 271,
-   "change_pct": -21.0
+   "v": 272,
+   "change_pct": -20.7
   },
   "follows": 0,
   "unfollows": 0,
@@ -132,29 +132,29 @@
     4
    ],
    "interactions": [
-    10,
-    2,
-    3,
+    9,
     6,
+    8,
+    6,
+    1,
+    0,
+    4,
+    20,
+    3,
+    8,
+    3,
+    5,
+    0,
+    0,
     1,
     0,
     0,
     7,
+    0,
+    0,
+    0,
+    7,
     2,
-    3,
-    1,
-    4,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    9,
-    2,
-    0,
-    2,
-    0,
     0,
     0,
     0,
@@ -163,7 +163,7 @@
    ],
    "video_3s": [
     39,
-    17,
+    18,
     5,
     64,
     16,
@@ -198,7 +198,7 @@
     "d": "2026-11-12 03:02",
     "t": "Once construction starts, knowing what is happening on site is only part of the picture. The more useful question is whether the project is ",
     "url": "https://www.facebook.com/reel/2412210922646426/",
-    "reach": 141,
+    "reach": 143,
     "react": 2,
     "com": 0,
     "sh": 1
@@ -207,7 +207,7 @@
     "d": "2026-11-02 11:32",
     "t": "A 3D model shows what your home will look like. A construction programme shows when each stage of the build should happen. On their own, eac",
     "url": "https://www.facebook.com/reel/2849470955505909/",
-    "reach": 126,
+    "reach": 127,
     "react": 3,
     "com": 0,
     "sh": 0
@@ -216,16 +216,16 @@
     "d": "2026-11-03 23:00",
     "t": "A door swing is a decision.\n\nWhich way a door opens affects where the light switches sit, how furniture fits and how people move through a r",
     "url": "https://www.facebook.com/122172046520990680/posts/122170801796990680",
-    "reach": 93,
+    "reach": 94,
     "react": 1,
     "com": 0,
-    "sh": 2
+    "sh": 3
    },
    {
     "d": "2026-11-09 19:00",
     "t": "The best time to move a wall is before it exists.\n\nIn the model, a wall can shift in seconds to test room proportions, circulation and furni",
     "url": "https://www.facebook.com/122172046520990680/posts/122171480666990680",
-    "reach": 87,
+    "reach": 88,
     "react": 2,
     "com": 0,
     "sh": 1
@@ -234,7 +234,7 @@
     "d": "2026-11-05 03:01",
     "t": "Knowing when your home will be finished is only part of the picture. Knowing when each stage needs to be funded matters just as much.\n\nAs pa",
     "url": "https://www.facebook.com/reel/1865533551307017/",
-    "reach": 86,
+    "reach": 87,
     "react": 1,
     "com": 0,
     "sh": 0
@@ -243,7 +243,7 @@
     "d": "2026-11-08 19:01",
     "t": "Natural stone has a front and a back.\n\nEvery slab carries its own pattern, veining and tonal variation. Which face is shown, which way the v",
     "url": "https://www.facebook.com/122172046520990680/posts/122171359232990680",
-    "reach": 80,
+    "reach": 81,
     "react": 1,
     "com": 0,
     "sh": 1
@@ -252,7 +252,7 @@
     "d": "2026-11-10 03:01",
     "t": "Move a window, change a ceiling height or shift a wall. What else does it affect?\n\nA single decision rarely stays in one place. It flows thr",
     "url": "https://www.facebook.com/reel/1106789358928290/",
-    "reach": 78,
+    "reach": 79,
     "react": 1,
     "com": 0,
     "sh": 0
@@ -261,7 +261,7 @@
     "d": "2026-11-09 15:00",
     "t": "Before the TV goes on the wall, check the window.\n\nA living room can look perfectly composed in a render, but where the screen faces matters",
     "url": "https://www.facebook.com/122172046520990680/posts/122171461652990680",
-    "reach": 77,
+    "reach": 78,
     "react": 1,
     "com": 0,
     "sh": 1
@@ -270,7 +270,7 @@
     "d": "2026-11-03 00:00",
     "t": "Melbourne Cup Day is part of the Victorian calendar, and a reminder that the working calendar matters on every project.\n\nA realistic constru",
     "url": "https://www.facebook.com/122172046520990680/posts/122170692122990680",
-    "reach": 72,
+    "reach": 73,
     "react": 3,
     "com": 0,
     "sh": 1
@@ -279,7 +279,7 @@
     "d": "2026-11-12 19:01",
     "t": "Sill height decides what you see when you sit.\n\nA window can frame the coastline perfectly from standing height, then show mostly wall once ",
     "url": "https://www.facebook.com/122172046520990680/posts/122171832158990680",
-    "reach": 68,
+    "reach": 70,
     "react": 1,
     "com": 0,
     "sh": 0
@@ -288,11 +288,11 @@
  },
  "instagram": {
   "followers": 55,
-  "following": null,
-  "posts_total": null,
+  "following": 36,
+  "posts_total": 170,
   "views": {
-   "v": 892,
-   "change_pct": -45.1
+   "v": 628,
+   "change_pct": -2.8
   },
   "reach": {
    "v": 258,
@@ -303,8 +303,8 @@
    "change_pct": -53.7
   },
   "profile_views": {
-   "v": null,
-   "change_pct": null
+   "v": 12,
+   "change_pct": -47.8
   },
   "views_from_followers_pct": 57.0,
   "views_from_non_followers_pct": 43.0,
@@ -313,36 +313,6 @@
   "reach_from_followers": 19,
   "reach_from_non_followers": 239,
   "daily": {
-   "views": [
-    110,
-    44,
-    19,
-    79,
-    13,
-    2,
-    26,
-    51,
-    88,
-    30,
-    59,
-    38,
-    17,
-    6,
-    1,
-    19,
-    2,
-    36,
-    82,
-    31,
-    1,
-    81,
-    47,
-    1,
-    8,
-    0,
-    0,
-    1
-   ],
    "reach": [
     67,
     13,
@@ -367,6 +337,36 @@
     1,
     61,
     6,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "views": [
+    83,
+    25,
+    18,
+    52,
+    11,
+    2,
+    14,
+    44,
+    79,
+    23,
+    40,
+    29,
+    17,
+    2,
+    0,
+    19,
+    0,
+    0,
+    65,
+    30,
+    1,
+    66,
+    8,
     0,
     0,
     0,
@@ -454,7 +454,7 @@
     "url": "https://www.instagram.com/reel/Dfi5Fz4lRuL/",
     "type": "VIDEO",
     "reach": 73,
-    "views": 78,
+    "views": 79,
     "react": 2,
     "com": 0,
     "sh": 0,
@@ -514,8 +514,8 @@
     "url": "https://www.instagram.com/p/DfnLsBUCn40/",
     "type": "IMAGE",
     "reach": 8,
-    "views": 12,
-    "react": 1,
+    "views": 13,
+    "react": 2,
     "com": 0,
     "sh": 0,
     "saved": 0
@@ -571,17 +571,17 @@
   "long_form_views": null,
   "top_videos": [
    {
-    "t": "Watch the Build Before It Begins",
+    "t": "Dx Living | Watch the Build Before It Begins",
     "views": 213,
     "minutes": null
    },
    {
-    "t": "The scaffold comes down on the western facade",
+    "t": "Project 251 | The scaffold comes down on the western facade",
     "views": 51,
     "minutes": null
    },
    {
-    "t": "One Model for Every Conversation",
+    "t": "DX Living | One Model for Every Conversation",
     "views": 13,
     "minutes": null
    }
@@ -589,17 +589,17 @@
   "source": "YouTube Studio (Chrome on Mac)"
  },
  "linkedin": {
-  "source": "LinkedIn Page analytics (Chrome on Mac)",
-  "stale": false,
+  "source": "carried forward (no API token / CSV)",
+  "stale": true,
   "followers": 143,
   "new_followers_28d": 3,
   "impressions": {
-   "v": 672,
-   "change_pct": -52.4
+   "v": 702,
+   "change_pct": -50.1
   },
   "reactions": {
    "v": 25,
-   "change_pct": -32.4
+   "change_pct": -34.2
   },
   "comments": {
    "v": 0,
@@ -610,32 +610,19 @@
    "change_pct": null
   },
   "page_views": {
-   "v": 19,
-   "change_pct": -79.3
+   "v": 20,
+   "change_pct": -78
   },
   "unique_visitors": {
-   "v": 8,
-   "change_pct": -78.4
+   "v": 9,
+   "change_pct": -75
   }
  },
  "errors": [],
  "commentary": {
-  "vi": "Reach giảm trên hầu hết kênh so với 28 ngày trước: LinkedIn impressions −52,4%, page views −79,3%; Facebook interactions −61,9%, visits −60,1%; Instagram views −45,1%. Trong ngày, Instagram views tăng từ 664 lên 892 và có thêm 1 follower (55). YouTube giữ 299 views/28 ngày, 8 subscriber.",
-  "en": "Reach fell on most channels versus the prior 28 days: LinkedIn impressions −52.4%, page views −79.3%; Facebook interactions −61.9%, visits −60.1%; Instagram views −45.1%. Day on day, Instagram views rose from 664 to 892 and gained 1 follower (55). YouTube holds 299 views in 28 days and 8 subscribers.",
-  "by": "Claude (Mac)",
-  "rating": "bad",
-  "verdict_vi": "Hiệu quả social kém so với kỳ trước ở cả Facebook, Instagram và LinkedIn.",
-  "verdict_en": "Social performance is weak versus the prior period across Facebook, Instagram and LinkedIn.",
-  "actions_vi": [
-   "Đăng chuỗi tiến độ Project 251 có tên người, kết bằng câu hỏi để kéo interactions Facebook (53) lên.",
-   "Đẩy lại video \"Watch the Build Before It Begins\" (213 views YouTube) lên LinkedIn và Instagram.",
-   "Tăng tương tác LinkedIn: 0 bình luận, 25 reactions (−32,4%) — mời nhân viên chia sẻ bài."
-  ],
-  "actions_en": [
-   "Post a named Project 251 progress series ending with a question to lift Facebook interactions (53).",
-   "Repurpose \"Watch the Build Before It Begins\" (213 YouTube views) on LinkedIn and Instagram.",
-   "Lift LinkedIn engagement: 0 comments, 25 reactions (−32.4%) — ask staff to share posts."
-  ]
+  "vi": "fb_followers 119 → 119; fb_views 2546 → 2460; fb_interactions 92 → 90; fb_visits 261 → 262; ig_followers 54 → 55; ig_views 664 → 628; ig_reach 260 → 258; ig_interactions 25 → 25.",
+  "en": "fb_followers 119 → 119; fb_views 2546 → 2460; fb_interactions 92 → 90; fb_visits 261 → 262; ig_followers 54 → 55; ig_views 664 → 628; ig_reach 260 → 258; ig_interactions 25 → 25.",
+  "by": "template"
  },
  "commentary_input": {
   "report": "Social media",
@@ -643,30 +630,31 @@
    "today": {
     "fb_followers": 119,
     "fb_views": 2460,
-    "fb_interactions": 53,
+    "fb_interactions": 90,
     "fb_visits": 262,
     "ig_followers": 55,
-    "ig_views": 892,
+    "ig_views": 628,
     "ig_reach": 258,
     "ig_interactions": 25,
     "yt_subscribers": 8,
     "yt_views_28d": 299,
     "li_followers": 143,
-    "li_impressions": 672,
+    "li_impressions": 702,
     "change_pct_vs_prior_28d": {
      "fb_views": -37.0,
-     "fb_viewers": -30.9,
+     "fb_viewers": -46.7,
      "fb_visits": -60.1,
-     "fb_interactions": -61.9,
-     "fb_video_3s": -21.0,
+     "fb_interactions": -68.1,
+     "fb_video_3s": -20.7,
      "fb_net_new_followers": -100.0,
-     "ig_views": -45.1,
+     "ig_views": -2.8,
      "ig_reach": -14.0,
      "ig_interactions": -53.7,
-     "li_impressions": -52.4,
-     "li_reactions": -32.4,
-     "li_page_views": -79.3,
-     "li_unique_visitors": -78.4
+     "ig_profile_views": -47.8,
+     "li_impressions": -50.1,
+     "li_reactions": -34.2,
+     "li_page_views": -78,
+     "li_unique_visitors": -75
     }
    },
    "previous": {
@@ -704,7 +692,7 @@
   }
  },
  "notes": {
-  "vi": "Reach giảm trên hầu hết kênh so với 28 ngày trước: LinkedIn impressions −52,4%, page views −79,3%; Facebook interactions −61,9%, visits −60,1%; Instagram views −45,1%. Trong ngày, Instagram views tăng từ 664 lên 892 và có thêm 1 follower (55). YouTube giữ 299 views/28 ngày, 8 subscriber.",
-  "en": "Reach fell on most channels versus the prior 28 days: LinkedIn impressions −52.4%, page views −79.3%; Facebook interactions −61.9%, visits −60.1%; Instagram views −45.1%. Day on day, Instagram views rose from 664 to 892 and gained 1 follower (55). YouTube holds 299 views in 28 days and 8 subscribers."
+  "vi": "fb_followers 119 → 119; fb_views 2546 → 2460; fb_interactions 92 → 90; fb_visits 261 → 262; ig_followers 54 → 55; ig_views 664 → 628; ig_reach 260 → 258; ig_interactions 25 → 25.",
+  "en": "fb_followers 119 → 119; fb_views 2546 → 2460; fb_interactions 92 → 90; fb_visits 261 → 262; ig_followers 54 → 55; ig_views 664 → 628; ig_reach 260 → 258; ig_interactions 25 → 25."
  }
 }
