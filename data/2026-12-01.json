@@ -8,7 +8,7 @@
  },
  "windows": {
   "meta": "2026-11-02 → 2026-11-29",
-  "youtube": "2026-11-02 → 2026-11-29",
+  "youtube": "2026-11-03 → 2026-11-30",
   "linkedin": "2026-11-02 → 2026-11-29"
  },
  "facebook": {
@@ -563,26 +563,26 @@
   "subscribers_net_28d": 0,
   "videos": null,
   "views_28d": {
-   "v": 299,
+   "v": 90,
    "change_pct": null
   },
-  "watch_time_hours": 0.3,
+  "watch_time_hours": 0.1,
   "shorts_views": null,
   "long_form_views": null,
   "top_videos": [
    {
-    "t": "Dx Living | Watch the Build Before It Begins",
-    "views": 213,
-    "minutes": null
-   },
-   {
-    "t": "Project 251 | The scaffold comes down on the western facade",
+    "t": "The scaffold comes down on the western facade",
     "views": 51,
     "minutes": null
    },
    {
-    "t": "DX Living | One Model for Every Conversation",
+    "t": "One Model for Every Conversation",
     "views": 13,
+    "minutes": null
+   },
+   {
+    "t": "Is the Project Where It Should Be?",
+    "views": 7,
     "minutes": null
    }
   ],
@@ -620,9 +620,22 @@
  },
  "errors": [],
  "commentary": {
-  "vi": "fb_followers 119 → 119; fb_views 2546 → 2460; fb_interactions 92 → 90; fb_visits 261 → 262; ig_followers 54 → 55; ig_views 664 → 628; ig_reach 260 → 258; ig_interactions 25 → 25.",
-  "en": "fb_followers 119 → 119; fb_views 2546 → 2460; fb_interactions 92 → 90; fb_visits 261 → 262; ig_followers 54 → 55; ig_views 664 → 628; ig_reach 260 → 258; ig_interactions 25 → 25.",
-  "by": "template"
+  "vi": "So với 28 ngày trước, mọi kênh đều giảm: lượt xem Facebook -37%, tương tác Facebook -68,1%, tương tác Instagram -53,7%, hiển thị LinkedIn -50,1%. Instagram thêm 1 người theo dõi (55), Facebook giữ 119. YouTube có 90 lượt xem trong 28 ngày với 8 người đăng ký.",
+  "en": "Versus the prior 28 days every channel is down: Facebook views -37%, Facebook interactions -68.1%, Instagram interactions -53.7%, LinkedIn impressions -50.1%. Instagram gained one follower (55) and Facebook held at 119. YouTube had 90 views in 28 days with 8 subscribers.",
+  "by": "Claude (Mac)",
+  "rating": "bad",
+  "verdict_vi": "Hiệu quả social kém: tương tác và lượt xem đều giảm mạnh so với kỳ trước.",
+  "verdict_en": "Social performance is weak, with reach and engagement well below the prior period.",
+  "actions_vi": [
+   "Tăng tần suất đăng trên Facebook để kéo lại lượt tương tác đang -68,1%",
+   "Đăng thêm Reels/video ngắn cho Instagram vì lượt xem chỉ giảm 2,8% trong khi tương tác giảm 53,7%",
+   "Chia sẻ lại bài LinkedIn từ tài khoản cá nhân đội ngũ để bù lượt xem trang -78%"
+  ],
+  "actions_en": [
+   "Post more often on Facebook to recover interactions, now down 68.1%",
+   "Add more Reels and short video on Instagram, where views fell only 2.8% but interactions fell 53.7%",
+   "Have team members reshare LinkedIn posts to offset the 78% drop in page views"
+  ]
  },
  "commentary_input": {
   "report": "Social media",
@@ -637,7 +650,7 @@
     "ig_reach": 258,
     "ig_interactions": 25,
     "yt_subscribers": 8,
-    "yt_views_28d": 299,
+    "yt_views_28d": 90,
     "li_followers": 143,
     "li_impressions": 702,
     "change_pct_vs_prior_28d": {
@@ -692,7 +705,7 @@
   }
  },
  "notes": {
-  "vi": "fb_followers 119 → 119; fb_views 2546 → 2460; fb_interactions 92 → 90; fb_visits 261 → 262; ig_followers 54 → 55; ig_views 664 → 628; ig_reach 260 → 258; ig_interactions 25 → 25.",
-  "en": "fb_followers 119 → 119; fb_views 2546 → 2460; fb_interactions 92 → 90; fb_visits 261 → 262; ig_followers 54 → 55; ig_views 664 → 628; ig_reach 260 → 258; ig_interactions 25 → 25."
+  "vi": "So với 28 ngày trước, mọi kênh đều giảm: lượt xem Facebook -37%, tương tác Facebook -68,1%, tương tác Instagram -53,7%, hiển thị LinkedIn -50,1%. Instagram thêm 1 người theo dõi (55), Facebook giữ 119. YouTube có 90 lượt xem trong 28 ngày với 8 người đăng ký.",
+  "en": "Versus the prior 28 days every channel is down: Facebook views -37%, Facebook interactions -68.1%, Instagram interactions -53.7%, LinkedIn impressions -50.1%. Instagram gained one follower (55) and Facebook held at 119. YouTube had 90 views in 28 days with 8 subscribers."
  }
 }
