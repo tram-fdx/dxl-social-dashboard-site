@@ -9,7 +9,7 @@
  "windows": {
   "meta": "2026-11-04 → 2026-12-01",
   "youtube": "2026-11-04 → 2026-12-01",
-  "linkedin": "2026-11-04 → 2026-12-01"
+  "linkedin": "2026-11-02 → 2026-12-01"
  },
  "facebook": {
   "followers": 119,
@@ -563,7 +563,7 @@
   "subscribers_net_28d": 0,
   "videos": null,
   "views_28d": {
-   "v": 90,
+   "v": 106,
    "change_pct": null
   },
   "watch_time_hours": 0.1,
@@ -576,30 +576,30 @@
     "minutes": null
    },
    {
-    "t": "One Model for Every Conversation",
-    "views": 13,
+    "t": "Not a single rock went into this rock wall.",
+    "views": 16,
     "minutes": null
    },
    {
-    "t": "Is the Project Where It Should Be?",
-    "views": 7,
+    "t": "One Model for Every Conversation",
+    "views": 13,
     "minutes": null
    }
   ],
   "source": "YouTube Studio (Chrome on Mac)"
  },
  "linkedin": {
-  "source": "carried forward (no API token / CSV)",
-  "stale": true,
-  "followers": 143,
-  "new_followers_28d": 3,
+  "source": "LinkedIn Page analytics (Chrome on Mac)",
+  "stale": false,
+  "followers": 142,
+  "new_followers_28d": 2,
   "impressions": {
-   "v": 702,
-   "change_pct": -50.1
+   "v": 720,
+   "change_pct": -47.4
   },
   "reactions": {
-   "v": 25,
-   "change_pct": -34.2
+   "v": 27,
+   "change_pct": -22.9
   },
   "comments": {
    "v": 0,
@@ -611,18 +611,31 @@
   },
   "page_views": {
    "v": 20,
-   "change_pct": -78
+   "change_pct": -76.7
   },
   "unique_visitors": {
    "v": 9,
-   "change_pct": -75
+   "change_pct": -74.3
   }
  },
  "errors": [],
  "commentary": {
-  "vi": "fb_followers 119 → 119; fb_views 2460 → 2371; fb_interactions 90 → 89; fb_visits 262 → 240; ig_followers 55 → 56; ig_views 628 → 571; ig_reach 258 → 224; ig_interactions 25 → 30.",
-  "en": "fb_followers 119 → 119; fb_views 2460 → 2371; fb_interactions 90 → 89; fb_visits 262 → 240; ig_followers 55 → 56; ig_views 628 → 571; ig_reach 258 → 224; ig_interactions 25 → 30.",
-  "by": "template"
+  "vi": "Các kênh vẫn giảm so với 28 ngày trước: Facebook views −32%, tương tác −58,4%; Instagram reach −38,8%; LinkedIn impressions −47,4%, page views −76,7%. Điểm sáng nhỏ: tương tác Instagram tăng 25→30 và YouTube lên 106 views (trước 90). Facebook không có follower mới ròng trong kỳ. Cần tăng tần suất và chất lượng bài trên Facebook và LinkedIn.",
+  "en": "Channels are still down versus the prior 28 days: Facebook views −32% and interactions −58.4%; Instagram reach −38.8%; LinkedIn impressions −47.4% and page views −76.7%. Small bright spots: Instagram interactions rose 25→30 and YouTube reached 106 views (from 90). Facebook gained no net new followers. Posting cadence and quality on Facebook and LinkedIn need a lift.",
+  "by": "Claude (Mac)",
+  "rating": "bad",
+  "verdict_vi": "Hiệu quả social kém: mọi chỉ số chính đều giảm 22–77% so với kỳ trước.",
+  "verdict_en": "Social performance is weak: every key metric is down 22–77% versus the prior period.",
+  "actions_vi": [
+   "Đăng lại đều đặn trên Facebook để kéo tương tác (−58,4%) và lượt ghé trang (−60,8%).",
+   "Trên LinkedIn, kết bài bằng câu hỏi cụ thể để phá mốc 0 bình luận và kéo page views (−76,7%).",
+   "Cắt video Project 251 (51 views trên YouTube) thành Reels cho Instagram và Facebook."
+  ],
+  "actions_en": [
+   "Resume a steady Facebook cadence to recover interactions (−58.4%) and page visits (−60.8%).",
+   "On LinkedIn, close posts with a specific question to break 0 comments and lift page views (−76.7%).",
+   "Cut the Project 251 video (51 YouTube views) into Reels for Instagram and Facebook."
+  ]
  },
  "commentary_input": {
   "report": "Social media",
@@ -637,9 +650,9 @@
     "ig_reach": 224,
     "ig_interactions": 30,
     "yt_subscribers": 8,
-    "yt_views_28d": 90,
-    "li_followers": 143,
-    "li_impressions": 702,
+    "yt_views_28d": 106,
+    "li_followers": 142,
+    "li_impressions": 720,
     "change_pct_vs_prior_28d": {
      "fb_views": -32.0,
      "fb_viewers": -44.0,
@@ -651,10 +664,10 @@
      "ig_reach": -38.8,
      "ig_interactions": -43.4,
      "ig_profile_views": -45.8,
-     "li_impressions": -50.1,
-     "li_reactions": -34.2,
-     "li_page_views": -78,
-     "li_unique_visitors": -75
+     "li_impressions": -47.4,
+     "li_reactions": -22.9,
+     "li_page_views": -76.7,
+     "li_unique_visitors": -74.3
     }
    },
    "previous": {
@@ -692,7 +705,7 @@
   }
  },
  "notes": {
-  "vi": "fb_followers 119 → 119; fb_views 2460 → 2371; fb_interactions 90 → 89; fb_visits 262 → 240; ig_followers 55 → 56; ig_views 628 → 571; ig_reach 258 → 224; ig_interactions 25 → 30.",
-  "en": "fb_followers 119 → 119; fb_views 2460 → 2371; fb_interactions 90 → 89; fb_visits 262 → 240; ig_followers 55 → 56; ig_views 628 → 571; ig_reach 258 → 224; ig_interactions 25 → 30."
+  "vi": "Các kênh vẫn giảm so với 28 ngày trước: Facebook views −32%, tương tác −58,4%; Instagram reach −38,8%; LinkedIn impressions −47,4%, page views −76,7%. Điểm sáng nhỏ: tương tác Instagram tăng 25→30 và YouTube lên 106 views (trước 90). Facebook không có follower mới ròng trong kỳ. Cần tăng tần suất và chất lượng bài trên Facebook và LinkedIn.",
+  "en": "Channels are still down versus the prior 28 days: Facebook views −32% and interactions −58.4%; Instagram reach −38.8%; LinkedIn impressions −47.4% and page views −76.7%. Small bright spots: Instagram interactions rose 25→30 and YouTube reached 106 views (from 90). Facebook gained no net new followers. Posting cadence and quality on Facebook and LinkedIn need a lift."
  }
 }
