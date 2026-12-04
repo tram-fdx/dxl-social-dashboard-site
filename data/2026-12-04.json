@@ -563,7 +563,7 @@
   "subscribers_net_28d": 0,
   "videos": null,
   "views_28d": {
-   "v": 106,
+   "v": 108,
    "change_pct": null
   },
   "watch_time_hours": 0.1,
@@ -577,7 +577,7 @@
    },
    {
     "t": "Not a single rock went into this rock wall.",
-    "views": 16,
+    "views": 17,
     "minutes": null
    },
    {
@@ -620,9 +620,22 @@
  },
  "errors": [],
  "commentary": {
-  "vi": "fb_followers 119 → 119; fb_views 2371 → 2507; fb_interactions 89 → 96; fb_visits 240 → 240; ig_followers 56 → 56; ig_views 571 → 676; ig_reach 224 → 330; ig_interactions 30 → 34.",
-  "en": "fb_followers 119 → 119; fb_views 2371 → 2507; fb_interactions 89 → 96; fb_visits 240 → 240; ig_followers 56 → 56; ig_views 571 → 676; ig_reach 224 → 330; ig_interactions 30 → 34.",
-  "by": "template"
+  "vi": "Instagram hồi phục: views 676 (−6,1% so với 28 ngày trước, tốt hơn mức −22,3% hôm qua), reach tăng từ 224 lên 330. Facebook views 2.507 nhưng lượt ghé trang −58% và tương tác −53,6% so với kỳ trước. LinkedIn chưa cập nhật hôm nay, impressions vẫn −47,4%; YouTube 108 views trong 28 ngày.",
+  "en": "Instagram is recovering: 676 views (−6.1% vs prior 28 days, up from −22.3% yesterday) and reach rose from 224 to 330. Facebook has 2,507 views but visits are −58% and interactions −53.6% vs the prior period. LinkedIn was not refreshed today and impressions remain −47.4%; YouTube has 108 views in 28 days.",
+  "by": "Claude (Mac)",
+  "rating": "bad",
+  "verdict_vi": "Hiệu quả social vẫn thấp hơn kỳ trước ở hầu hết chỉ số, dù Instagram đã bớt giảm.",
+  "verdict_en": "Social performance is still below the prior period on most metrics, though Instagram's decline is easing.",
+  "actions_vi": [
+   "Tăng bài video trên Facebook vì video 3 giây là chỉ số duy nhất tăng (+12,4%)",
+   "Lên lịch đều bài LinkedIn để kéo lại page views (−76,7%) và impressions",
+   "Cắt video YouTube 'scaffold' (51 views) thành Reels cho IG/FB"
+  ],
+  "actions_en": [
+   "Post more Facebook video since 3-second views are the only metric up (+12.4%)",
+   "Schedule regular LinkedIn posts to recover page views (−76.7%) and impressions",
+   "Cut the YouTube 'scaffold' video (51 views) into Reels for IG/FB"
+  ]
  },
  "commentary_input": {
   "report": "Social media",
@@ -637,7 +650,7 @@
     "ig_reach": 330,
     "ig_interactions": 34,
     "yt_subscribers": 8,
-    "yt_views_28d": 106,
+    "yt_views_28d": 108,
     "li_followers": 142,
     "li_impressions": 720,
     "change_pct_vs_prior_28d": {
@@ -692,7 +705,7 @@
   }
  },
  "notes": {
-  "vi": "fb_followers 119 → 119; fb_views 2371 → 2507; fb_interactions 89 → 96; fb_visits 240 → 240; ig_followers 56 → 56; ig_views 571 → 676; ig_reach 224 → 330; ig_interactions 30 → 34.",
-  "en": "fb_followers 119 → 119; fb_views 2371 → 2507; fb_interactions 89 → 96; fb_visits 240 → 240; ig_followers 56 → 56; ig_views 571 → 676; ig_reach 224 → 330; ig_interactions 30 → 34."
+  "vi": "Instagram hồi phục: views 676 (−6,1% so với 28 ngày trước, tốt hơn mức −22,3% hôm qua), reach tăng từ 224 lên 330. Facebook views 2.507 nhưng lượt ghé trang −58% và tương tác −53,6% so với kỳ trước. LinkedIn chưa cập nhật hôm nay, impressions vẫn −47,4%; YouTube 108 views trong 28 ngày.",
+  "en": "Instagram is recovering: 676 views (−6.1% vs prior 28 days, up from −22.3% yesterday) and reach rose from 224 to 330. Facebook has 2,507 views but visits are −58% and interactions −53.6% vs the prior period. LinkedIn was not refreshed today and impressions remain −47.4%; YouTube has 108 views in 28 days."
  }
 }

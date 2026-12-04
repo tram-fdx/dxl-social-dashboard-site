@@ -1,6 +1,6 @@
 {
  "derived": true,
- "generated_at": "2026-12-03",
+ "generated_at": "2026-12-04",
  "grain_legend": {
   "day": "The measurement for that exact day. Can be summed over a range.",
   "state": "A state metric at scan time. Average or take the end value, never sum.",
@@ -10132,7 +10132,7 @@
     },
     {
      "d": "2026-12-04",
-     "v": 106
+     "v": 108
     }
    ]
   },
