@@ -198,7 +198,7 @@
     "d": "2026-12-02 09:40",
     "t": "This home has a cliff, and it's not what you think.\n\nIt starts as a simple wire mesh. At Project 251, the artisan team builds the mesh syste",
     "url": "https://www.facebook.com/reel/2389224961893582/",
-    "reach": 172,
+    "reach": 182,
     "react": 4,
     "com": 0,
     "sh": 1
@@ -207,7 +207,7 @@
     "d": "2026-11-12 03:02",
     "t": "Once construction starts, knowing what is happening on site is only part of the picture. The more useful question is whether the project is ",
     "url": "https://www.facebook.com/reel/2412210922646426/",
-    "reach": 146,
+    "reach": 149,
     "react": 2,
     "com": 0,
     "sh": 1
@@ -216,7 +216,7 @@
     "d": "2026-12-01 09:38",
     "t": "Not a single rock went into this rock wall.\n\nThe void wall at Project 251 is almost fully carved and now curing. The artisans worked from th",
     "url": "https://www.facebook.com/reel/2251353925430959/",
-    "reach": 142,
+    "reach": 147,
     "react": 7,
     "com": 0,
     "sh": 1
@@ -225,7 +225,7 @@
     "d": "2026-11-09 19:00",
     "t": "The best time to move a wall is before it exists.\n\nIn the model, a wall can shift in seconds to test room proportions, circulation and furni",
     "url": "https://www.facebook.com/122172046520990680/posts/122171480666990680",
-    "reach": 88,
+    "reach": 89,
     "react": 2,
     "com": 0,
     "sh": 1
@@ -234,7 +234,16 @@
     "d": "2026-11-05 03:01",
     "t": "Knowing when your home will be finished is only part of the picture. Knowing when each stage needs to be funded matters just as much.\n\nAs pa",
     "url": "https://www.facebook.com/reel/1865533551307017/",
-    "reach": 88,
+    "reach": 89,
+    "react": 1,
+    "com": 0,
+    "sh": 0
+   },
+   {
+    "d": "2026-11-10 03:01",
+    "t": "Move a window, change a ceiling height or shift a wall. What else does it affect?\n\nA single decision rarely stays in one place. It flows thr",
+    "url": "https://www.facebook.com/reel/1106789358928290/",
+    "reach": 82,
     "react": 1,
     "com": 0,
     "sh": 0
@@ -243,25 +252,16 @@
     "d": "2026-11-08 19:01",
     "t": "Natural stone has a front and a back.\n\nEvery slab carries its own pattern, veining and tonal variation. Which face is shown, which way the v",
     "url": "https://www.facebook.com/122172046520990680/posts/122171359232990680",
-    "reach": 81,
+    "reach": 82,
     "react": 1,
     "com": 0,
     "sh": 1
    },
    {
-    "d": "2026-11-10 03:01",
-    "t": "Move a window, change a ceiling height or shift a wall. What else does it affect?\n\nA single decision rarely stays in one place. It flows thr",
-    "url": "https://www.facebook.com/reel/1106789358928290/",
-    "reach": 80,
-    "react": 1,
-    "com": 0,
-    "sh": 0
-   },
-   {
     "d": "2026-11-09 15:00",
     "t": "Before the TV goes on the wall, check the window.\n\nA living room can look perfectly composed in a render, but where the screen faces matters",
     "url": "https://www.facebook.com/122172046520990680/posts/122171461652990680",
-    "reach": 78,
+    "reach": 79,
     "react": 1,
     "com": 0,
     "sh": 1
@@ -270,7 +270,7 @@
     "d": "2026-11-12 19:01",
     "t": "Sill height decides what you see when you sit.\n\nA window can frame the coastline perfectly from standing height, then show mostly wall once ",
     "url": "https://www.facebook.com/122172046520990680/posts/122171832158990680",
-    "reach": 72,
+    "reach": 76,
     "react": 1,
     "com": 0,
     "sh": 0
@@ -279,7 +279,7 @@
     "d": "2026-11-13 03:00",
     "t": "How many people will be on site next week?\n\nA construction programme shows the activities planned and when they are expected to happen. But ",
     "url": "https://www.facebook.com/122172046520990680/posts/122171867300990680",
-    "reach": 69,
+    "reach": 73,
     "react": 1,
     "com": 0,
     "sh": 0
@@ -289,7 +289,7 @@
  "instagram": {
   "followers": 56,
   "following": 36,
-  "posts_total": 171,
+  "posts_total": 172,
   "views": {
    "v": 676,
    "change_pct": -6.1
@@ -461,6 +461,18 @@
     "saved": 0
    },
    {
+    "d": "2026-12-04 09:48",
+    "t": "The scaffold is down at 251, and the facade finally stands in daylight.\n\nAfter months of framing, linings and careful sequencing at 251 Stat",
+    "url": "https://www.instagram.com/reel/DghajvMTCy6/",
+    "type": "VIDEO",
+    "reach": 67,
+    "views": 85,
+    "react": 4,
+    "com": 0,
+    "sh": 1,
+    "saved": 0
+   },
+   {
     "d": "2026-11-05 03:03",
     "t": "Knowing when your home will be finished is only part of the picture. Knowing when each stage needs to be funded matters just as much.\n\nAs pa",
     "url": "https://www.instagram.com/reel/DfWBIk5lRUP/",
@@ -543,18 +555,6 @@
     "com": 0,
     "sh": 0,
     "saved": 0
-   },
-   {
-    "d": "2026-11-10 03:01",
-    "t": "Before the TV goes on the wall, check the window.\n\nA living room can look perfectly composed in a render, but where the screen faces matters",
-    "url": "https://www.instagram.com/p/Dfi5LdiirLv/",
-    "type": "CAROUSEL_ALBUM",
-    "reach": 8,
-    "views": 23,
-    "react": 3,
-    "com": 0,
-    "sh": 0,
-    "saved": 0
    }
   ]
  },
@@ -563,7 +563,7 @@
   "subscribers_net_28d": 0,
   "videos": null,
   "views_28d": {
-   "v": 108,
+   "v": 106,
    "change_pct": null
   },
   "watch_time_hours": 0.1,
@@ -577,7 +577,7 @@
    },
    {
     "t": "Not a single rock went into this rock wall.",
-    "views": 17,
+    "views": 16,
     "minutes": null
    },
    {
@@ -620,22 +620,9 @@
  },
  "errors": [],
  "commentary": {
-  "vi": "Instagram hồi phục: views 676 (−6,1% so với 28 ngày trước, tốt hơn mức −22,3% hôm qua), reach tăng từ 224 lên 330. Facebook views 2.507 nhưng lượt ghé trang −58% và tương tác −53,6% so với kỳ trước. LinkedIn chưa cập nhật hôm nay, impressions vẫn −47,4%; YouTube 108 views trong 28 ngày.",
-  "en": "Instagram is recovering: 676 views (−6.1% vs prior 28 days, up from −22.3% yesterday) and reach rose from 224 to 330. Facebook has 2,507 views but visits are −58% and interactions −53.6% vs the prior period. LinkedIn was not refreshed today and impressions remain −47.4%; YouTube has 108 views in 28 days.",
-  "by": "Claude (Mac)",
-  "rating": "bad",
-  "verdict_vi": "Hiệu quả social vẫn thấp hơn kỳ trước ở hầu hết chỉ số, dù Instagram đã bớt giảm.",
-  "verdict_en": "Social performance is still below the prior period on most metrics, though Instagram's decline is easing.",
-  "actions_vi": [
-   "Tăng bài video trên Facebook vì video 3 giây là chỉ số duy nhất tăng (+12,4%)",
-   "Lên lịch đều bài LinkedIn để kéo lại page views (−76,7%) và impressions",
-   "Cắt video YouTube 'scaffold' (51 views) thành Reels cho IG/FB"
-  ],
-  "actions_en": [
-   "Post more Facebook video since 3-second views are the only metric up (+12.4%)",
-   "Schedule regular LinkedIn posts to recover page views (−76.7%) and impressions",
-   "Cut the YouTube 'scaffold' video (51 views) into Reels for IG/FB"
-  ]
+  "vi": "fb_followers 119 → 119; fb_views 2371 → 2507; fb_interactions 89 → 96; fb_visits 240 → 240; ig_followers 56 → 56; ig_views 571 → 676; ig_reach 224 → 330; ig_interactions 30 → 34.",
+  "en": "fb_followers 119 → 119; fb_views 2371 → 2507; fb_interactions 89 → 96; fb_visits 240 → 240; ig_followers 56 → 56; ig_views 571 → 676; ig_reach 224 → 330; ig_interactions 30 → 34.",
+  "by": "template"
  },
  "commentary_input": {
   "report": "Social media",
@@ -650,7 +637,7 @@
     "ig_reach": 330,
     "ig_interactions": 34,
     "yt_subscribers": 8,
-    "yt_views_28d": 108,
+    "yt_views_28d": 106,
     "li_followers": 142,
     "li_impressions": 720,
     "change_pct_vs_prior_28d": {
@@ -705,7 +692,7 @@
   }
  },
  "notes": {
-  "vi": "Instagram hồi phục: views 676 (−6,1% so với 28 ngày trước, tốt hơn mức −22,3% hôm qua), reach tăng từ 224 lên 330. Facebook views 2.507 nhưng lượt ghé trang −58% và tương tác −53,6% so với kỳ trước. LinkedIn chưa cập nhật hôm nay, impressions vẫn −47,4%; YouTube 108 views trong 28 ngày.",
-  "en": "Instagram is recovering: 676 views (−6.1% vs prior 28 days, up from −22.3% yesterday) and reach rose from 224 to 330. Facebook has 2,507 views but visits are −58% and interactions −53.6% vs the prior period. LinkedIn was not refreshed today and impressions remain −47.4%; YouTube has 108 views in 28 days."
+  "vi": "fb_followers 119 → 119; fb_views 2371 → 2507; fb_interactions 89 → 96; fb_visits 240 → 240; ig_followers 56 → 56; ig_views 571 → 676; ig_reach 224 → 330; ig_interactions 30 → 34.",
+  "en": "fb_followers 119 → 119; fb_views 2371 → 2507; fb_interactions 89 → 96; fb_visits 240 → 240; ig_followers 56 → 56; ig_views 571 → 676; ig_reach 224 → 330; ig_interactions 30 → 34."
  }
 }
