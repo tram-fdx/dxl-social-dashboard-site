@@ -9,7 +9,7 @@
  "windows": {
   "meta": "2026-11-06 → 2026-12-03",
   "youtube": "2026-11-06 → 2026-12-03",
-  "linkedin": "2026-11-06 → 2026-12-03"
+  "linkedin": "2026-11-04 → 2026-12-03"
  },
  "facebook": {
   "followers": 119,
@@ -563,7 +563,7 @@
   "subscribers_net_28d": 0,
   "videos": null,
   "views_28d": {
-   "v": 106,
+   "v": 102,
    "change_pct": null
   },
   "watch_time_hours": 0.1,
@@ -571,13 +571,13 @@
   "long_form_views": null,
   "top_videos": [
    {
-    "t": "The scaffold comes down on the western facade",
+    "t": "Project 251 | The scaffold comes down on the western facade",
     "views": 51,
     "minutes": null
    },
    {
     "t": "Not a single rock went into this rock wall.",
-    "views": 16,
+    "views": 18,
     "minutes": null
    },
    {
@@ -589,17 +589,17 @@
   "source": "YouTube Studio (Chrome on Mac)"
  },
  "linkedin": {
-  "source": "carried forward (no API token / CSV)",
-  "stale": true,
+  "source": "LinkedIn Page analytics (Chrome on Mac)",
+  "stale": false,
   "followers": 142,
   "new_followers_28d": 2,
   "impressions": {
-   "v": 720,
-   "change_pct": -47.4
+   "v": 729,
+   "change_pct": -47
   },
   "reactions": {
-   "v": 27,
-   "change_pct": -22.9
+   "v": 29,
+   "change_pct": -14.7
   },
   "comments": {
    "v": 0,
@@ -620,9 +620,22 @@
  },
  "errors": [],
  "commentary": {
-  "vi": "fb_followers 119 → 119; fb_views 2507 → 2473; fb_interactions 96 → 93; fb_visits 240 → 213; ig_followers 56 → 56; ig_views 676 → 635; ig_reach 330 → 287; ig_interactions 34 → 31.",
-  "en": "fb_followers 119 → 119; fb_views 2507 → 2473; fb_interactions 96 → 93; fb_visits 240 → 213; ig_followers 56 → 56; ig_views 676 → 635; ig_reach 330 → 287; ig_interactions 34 → 31.",
-  "by": "template"
+  "vi": "Các kênh vẫn giảm so với 28 ngày trước: lượt xem Facebook −23,8%, lượt ghé trang −64,4%, tương tác −54,6%; Instagram lượt xem −17% và reach −28,6%. LinkedIn đạt 729 lượt hiển thị (−47%) và lượt xem trang −76,7%. YouTube 102 lượt xem trong 28 ngày, 8 người đăng ký. Nên đẩy lại nội dung video vì video 3 giây Facebook chuyển từ +12,4% sang −17,8%.",
+  "en": "Channels are still down on the prior 28 days: Facebook views −23.8%, visits −64.4%, interactions −54.6%; Instagram views −17% and reach −28.6%. LinkedIn reached 729 impressions (−47%) with page views −76.7%. YouTube had 102 views over 28 days and 8 subscribers. Push video again, as Facebook 3-second video views swung from +12.4% to −17.8%.",
+  "by": "Claude (Mac)",
+  "rating": "bad",
+  "verdict_vi": "Hiệu quả social yếu: hầu hết chỉ số giảm từ 15% đến 76% so với kỳ trước.",
+  "verdict_en": "Social performance is weak: most metrics are down 15% to 76% versus the prior period.",
+  "actions_vi": [
+   "Đăng chuỗi video Project 251 (bài scaffold đang dẫn YouTube với 51 lượt xem) lên Facebook và Instagram.",
+   "Thêm câu hỏi cuối bài LinkedIn để kéo bình luận và lượt xem trang.",
+   "Chạy lại một bài Facebook có lời kêu gọi theo dõi vì follower mới giảm 100%."
+  ],
+  "actions_en": [
+   "Post the Project 251 video series (the scaffold video leads YouTube at 51 views) to Facebook and Instagram.",
+   "End LinkedIn posts with a question to drive comments and page views.",
+   "Run a Facebook post with a follow call-to-action, as net new followers fell 100%."
+  ]
  },
  "commentary_input": {
   "report": "Social media",
@@ -637,9 +650,9 @@
     "ig_reach": 287,
     "ig_interactions": 31,
     "yt_subscribers": 8,
-    "yt_views_28d": 106,
+    "yt_views_28d": 102,
     "li_followers": 142,
-    "li_impressions": 720,
+    "li_impressions": 729,
     "change_pct_vs_prior_28d": {
      "fb_views": -23.8,
      "fb_viewers": -36.2,
@@ -651,8 +664,8 @@
      "ig_reach": -28.6,
      "ig_interactions": -40.4,
      "ig_profile_views": -47.8,
-     "li_impressions": -47.4,
-     "li_reactions": -22.9,
+     "li_impressions": -47,
+     "li_reactions": -14.7,
      "li_page_views": -76.7,
      "li_unique_visitors": -74.3
     }
@@ -692,7 +705,7 @@
   }
  },
  "notes": {
-  "vi": "fb_followers 119 → 119; fb_views 2507 → 2473; fb_interactions 96 → 93; fb_visits 240 → 213; ig_followers 56 → 56; ig_views 676 → 635; ig_reach 330 → 287; ig_interactions 34 → 31.",
-  "en": "fb_followers 119 → 119; fb_views 2507 → 2473; fb_interactions 96 → 93; fb_visits 240 → 213; ig_followers 56 → 56; ig_views 676 → 635; ig_reach 330 → 287; ig_interactions 34 → 31."
+  "vi": "Các kênh vẫn giảm so với 28 ngày trước: lượt xem Facebook −23,8%, lượt ghé trang −64,4%, tương tác −54,6%; Instagram lượt xem −17% và reach −28,6%. LinkedIn đạt 729 lượt hiển thị (−47%) và lượt xem trang −76,7%. YouTube 102 lượt xem trong 28 ngày, 8 người đăng ký. Nên đẩy lại nội dung video vì video 3 giây Facebook chuyển từ +12,4% sang −17,8%.",
+  "en": "Channels are still down on the prior 28 days: Facebook views −23.8%, visits −64.4%, interactions −54.6%; Instagram views −17% and reach −28.6%. LinkedIn reached 729 impressions (−47%) with page views −76.7%. YouTube had 102 views over 28 days and 8 subscribers. Push video again, as Facebook 3-second video views swung from +12.4% to −17.8%."
  }
 }
