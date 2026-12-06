@@ -8,7 +8,7 @@
  },
  "windows": {
   "meta": "2026-11-06 → 2026-12-03",
-  "youtube": "2026-11-06 → 2026-12-03",
+  "youtube": "2026-11-07 → 2026-12-04",
   "linkedin": "2026-11-04 → 2026-12-03"
  },
  "facebook": {
@@ -620,21 +620,21 @@
  },
  "errors": [],
  "commentary": {
-  "vi": "Các kênh vẫn giảm so với 28 ngày trước: lượt xem Facebook −23,8%, lượt ghé trang −64,4%, tương tác −54,6%; Instagram lượt xem −17% và reach −28,6%. LinkedIn đạt 729 lượt hiển thị (−47%) và lượt xem trang −76,7%. YouTube 102 lượt xem trong 28 ngày, 8 người đăng ký. Nên đẩy lại nội dung video vì video 3 giây Facebook chuyển từ +12,4% sang −17,8%.",
-  "en": "Channels are still down on the prior 28 days: Facebook views −23.8%, visits −64.4%, interactions −54.6%; Instagram views −17% and reach −28.6%. LinkedIn reached 729 impressions (−47%) with page views −76.7%. YouTube had 102 views over 28 days and 8 subscribers. Push video again, as Facebook 3-second video views swung from +12.4% to −17.8%.",
+  "vi": "Lượt xem Facebook 28 ngày còn 2.473 (-23,8% so với kỳ trước), lượt truy cập trang giảm mạnh -64,4% và tương tác -54,6%. Instagram cũng đi xuống: reach 287 (-28,6%), tương tác -40,4%. LinkedIn giữ 142 người theo dõi, hiển thị 729 nhưng vẫn thấp hơn kỳ trước 47%. Nên tăng nhịp đăng video/Reel vì FB video 3 giây đã chuyển từ +12,4% sang -17,8%.",
+  "en": "Facebook 28-day views fell to 2,473 (-23.8% vs the prior period), with page visits down 64.4% and interactions down 54.6%. Instagram also slipped: reach 287 (-28.6%), interactions -40.4%. LinkedIn holds 142 followers and 729 impressions, still 47% below the prior period. Step up video/Reel output, since FB 3-second video views swung from +12.4% to -17.8%.",
   "by": "Claude (Mac)",
   "rating": "bad",
-  "verdict_vi": "Hiệu quả social yếu: hầu hết chỉ số giảm từ 15% đến 76% so với kỳ trước.",
-  "verdict_en": "Social performance is weak: most metrics are down 15% to 76% versus the prior period.",
+  "verdict_vi": "Hiệu quả social kém: mọi chỉ số chính đều thấp hơn kỳ 28 ngày trước, follower đứng yên.",
+  "verdict_en": "Social performance is weak: every key metric is below the prior 28 days and followers are flat.",
   "actions_vi": [
-   "Đăng chuỗi video Project 251 (bài scaffold đang dẫn YouTube với 51 lượt xem) lên Facebook và Instagram.",
-   "Thêm câu hỏi cuối bài LinkedIn để kéo bình luận và lượt xem trang.",
-   "Chạy lại một bài Facebook có lời kêu gọi theo dõi vì follower mới giảm 100%."
+   "Đăng thêm 2-3 Reel/video ngắn mỗi tuần trên FB và IG để kéo lại lượt xem video 3 giây (-17,8%).",
+   "Gắn CTA về trang trong mỗi bài để cải thiện lượt truy cập FB (-64,4%) và page views LinkedIn (-76,7%).",
+   "Đặt câu hỏi/thăm dò trong caption để nâng tương tác IG (-40,4%) và FB (-54,6%)."
   ],
   "actions_en": [
-   "Post the Project 251 video series (the scaffold video leads YouTube at 51 views) to Facebook and Instagram.",
-   "End LinkedIn posts with a question to drive comments and page views.",
-   "Run a Facebook post with a follow call-to-action, as net new followers fell 100%."
+   "Post 2-3 more Reels/short videos per week on FB and IG to recover 3-second video views (-17.8%).",
+   "Add a page CTA to every post to lift FB visits (-64.4%) and LinkedIn page views (-76.7%).",
+   "Use questions/polls in captions to raise IG (-40.4%) and FB (-54.6%) interactions."
   ]
  },
  "commentary_input": {
@@ -705,7 +705,7 @@
   }
  },
  "notes": {
-  "vi": "Các kênh vẫn giảm so với 28 ngày trước: lượt xem Facebook −23,8%, lượt ghé trang −64,4%, tương tác −54,6%; Instagram lượt xem −17% và reach −28,6%. LinkedIn đạt 729 lượt hiển thị (−47%) và lượt xem trang −76,7%. YouTube 102 lượt xem trong 28 ngày, 8 người đăng ký. Nên đẩy lại nội dung video vì video 3 giây Facebook chuyển từ +12,4% sang −17,8%.",
-  "en": "Channels are still down on the prior 28 days: Facebook views −23.8%, visits −64.4%, interactions −54.6%; Instagram views −17% and reach −28.6%. LinkedIn reached 729 impressions (−47%) with page views −76.7%. YouTube had 102 views over 28 days and 8 subscribers. Push video again, as Facebook 3-second video views swung from +12.4% to −17.8%."
+  "vi": "Lượt xem Facebook 28 ngày còn 2.473 (-23,8% so với kỳ trước), lượt truy cập trang giảm mạnh -64,4% và tương tác -54,6%. Instagram cũng đi xuống: reach 287 (-28,6%), tương tác -40,4%. LinkedIn giữ 142 người theo dõi, hiển thị 729 nhưng vẫn thấp hơn kỳ trước 47%. Nên tăng nhịp đăng video/Reel vì FB video 3 giây đã chuyển từ +12,4% sang -17,8%.",
+  "en": "Facebook 28-day views fell to 2,473 (-23.8% vs the prior period), with page visits down 64.4% and interactions down 54.6%. Instagram also slipped: reach 287 (-28.6%), interactions -40.4%. LinkedIn holds 142 followers and 729 impressions, still 47% below the prior period. Step up video/Reel output, since FB 3-second video views swung from +12.4% to -17.8%."
  }
 }
