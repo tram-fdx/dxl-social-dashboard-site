@@ -8,8 +8,8 @@
  },
  "windows": {
   "meta": "2026-11-07 → 2026-12-04",
-  "youtube": "2026-11-07 → 2026-12-04",
-  "linkedin": "2026-11-07 → 2026-12-04"
+  "youtube": "2026-11-08 → 2026-12-05",
+  "linkedin": "2026-11-06 → 2026-12-05"
  },
  "facebook": {
   "followers": 119,
@@ -563,7 +563,7 @@
   "subscribers_net_28d": 0,
   "videos": null,
   "views_28d": {
-   "v": 102,
+   "v": 100,
    "change_pct": null
   },
   "watch_time_hours": 0.1,
@@ -589,17 +589,17 @@
   "source": "YouTube Studio (Chrome on Mac)"
  },
  "linkedin": {
-  "source": "carried forward (no API token / CSV)",
-  "stale": true,
+  "source": "LinkedIn Page analytics (Chrome on Mac)",
+  "stale": false,
   "followers": 142,
   "new_followers_28d": 2,
   "impressions": {
-   "v": 729,
-   "change_pct": -47
+   "v": 706,
+   "change_pct": -48
   },
   "reactions": {
-   "v": 29,
-   "change_pct": -14.7
+   "v": 24,
+   "change_pct": -41.5
   },
   "comments": {
    "v": 0,
@@ -610,19 +610,32 @@
    "change_pct": null
   },
   "page_views": {
-   "v": 20,
-   "change_pct": -76.7
+   "v": 22,
+   "change_pct": -73.8
   },
   "unique_visitors": {
-   "v": 9,
-   "change_pct": -74.3
+   "v": 11,
+   "change_pct": -67.6
   }
  },
  "errors": [],
  "commentary": {
-  "vi": "fb_followers 119 → 119; fb_views 2473 → 2535; fb_interactions 93 → 99; fb_visits 213 → 213; ig_followers 56 → 56; ig_views 635 → 806; ig_reach 287 → 419; ig_interactions 31 → 40.",
-  "en": "fb_followers 119 → 119; fb_views 2473 → 2535; fb_interactions 93 → 99; fb_visits 213 → 213; ig_followers 56 → 56; ig_views 635 → 806; ig_reach 287 → 419; ig_interactions 31 → 40.",
-  "by": "template"
+  "vi": "Instagram hồi phục: lượt xem 806 (+4,0% so với 28 ngày trước) và reach 419 (+4,2%). Facebook vẫn giảm mạnh với lượt ghé trang −64,3% và tương tác −51,5%. LinkedIn đi xuống: 706 impressions (−48%), lượt xem trang −73,8%. YouTube có 100 lượt xem trong 28 ngày.",
+  "en": "Instagram recovered: 806 views (+4.0% vs the prior 28 days) and reach of 419 (+4.2%). Facebook is still falling sharply, with page visits −64.3% and interactions −51.5%. LinkedIn slid to 706 impressions (−48%) with page views −73.8%. YouTube had 100 views in 28 days.",
+  "by": "Claude (Mac)",
+  "rating": "bad",
+  "verdict_vi": "Mạng xã hội nhìn chung kém so với kỳ trước; chỉ Instagram tăng nhẹ.",
+  "verdict_en": "Social is weaker than the prior period overall; only Instagram grew slightly.",
+  "actions_vi": [
+   "Đăng lại trên LinkedIn bài có người thật/đối tác để kéo impressions (đang −48%).",
+   "Facebook: thêm video ngắn và câu hỏi cuối bài để cứu tương tác (−51,5%).",
+   "Tận dụng đà Instagram: đăng thêm Reels cùng chủ đề với bài đang tăng reach."
+  ],
+  "actions_en": [
+   "LinkedIn: post content featuring real people/partners to lift impressions (−48%).",
+   "Facebook: add short videos and end-of-post questions to recover interactions (−51.5%).",
+   "Ride Instagram's momentum: add Reels on the same themes that grew reach."
+  ]
  },
  "commentary_input": {
   "report": "Social media",
@@ -637,9 +650,9 @@
     "ig_reach": 419,
     "ig_interactions": 40,
     "yt_subscribers": 8,
-    "yt_views_28d": 102,
+    "yt_views_28d": 100,
     "li_followers": 142,
-    "li_impressions": 729,
+    "li_impressions": 706,
     "change_pct_vs_prior_28d": {
      "fb_views": -22.8,
      "fb_viewers": -34.0,
@@ -651,10 +664,10 @@
      "ig_reach": 4.2,
      "ig_interactions": -23.1,
      "ig_profile_views": -34.8,
-     "li_impressions": -47,
-     "li_reactions": -14.7,
-     "li_page_views": -76.7,
-     "li_unique_visitors": -74.3
+     "li_impressions": -48,
+     "li_reactions": -41.5,
+     "li_page_views": -73.8,
+     "li_unique_visitors": -67.6
     }
    },
    "previous": {
@@ -692,7 +705,7 @@
   }
  },
  "notes": {
-  "vi": "fb_followers 119 → 119; fb_views 2473 → 2535; fb_interactions 93 → 99; fb_visits 213 → 213; ig_followers 56 → 56; ig_views 635 → 806; ig_reach 287 → 419; ig_interactions 31 → 40.",
-  "en": "fb_followers 119 → 119; fb_views 2473 → 2535; fb_interactions 93 → 99; fb_visits 213 → 213; ig_followers 56 → 56; ig_views 635 → 806; ig_reach 287 → 419; ig_interactions 31 → 40."
+  "vi": "Instagram hồi phục: lượt xem 806 (+4,0% so với 28 ngày trước) và reach 419 (+4,2%). Facebook vẫn giảm mạnh với lượt ghé trang −64,3% và tương tác −51,5%. LinkedIn đi xuống: 706 impressions (−48%), lượt xem trang −73,8%. YouTube có 100 lượt xem trong 28 ngày.",
+  "en": "Instagram recovered: 806 views (+4.0% vs the prior 28 days) and reach of 419 (+4.2%). Facebook is still falling sharply, with page visits −64.3% and interactions −51.5%. LinkedIn slid to 706 impressions (−48%) with page views −73.8%. YouTube had 100 views in 28 days."
  }
 }
