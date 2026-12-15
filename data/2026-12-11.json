@@ -9,7 +9,7 @@
  "windows": {
   "meta": "2026-11-10 → 2026-12-09",
   "youtube": "2026-11-15 → 2026-12-12",
-  "linkedin": "2026-11-09 → 2026-12-08"
+  "linkedin": "2026-11-14 → 2026-12-13"
  },
  "facebook": {
   "followers": 119,
@@ -437,33 +437,33 @@
   "source": "YouTube Studio (Chrome on Mac)"
  },
  "linkedin": {
-  "source": "LinkedIn admin analytics (Chrome on Mac), live",
+  "source": "LinkedIn Page analytics (Chrome on Mac)",
   "stale": false,
-  "followers": 142,
-  "new_followers_28d": 3,
+  "followers": 143,
+  "new_followers_28d": 1,
   "impressions": {
-   "v": 710,
-   "change_pct": -39.1
+   "v": 586,
+   "change_pct": -40.9
   },
   "reactions": {
-   "v": 27,
-   "change_pct": 12.5
+   "v": 24,
+   "change_pct": 0
   },
   "comments": {
    "v": 0,
-   "change_pct": 0
+   "change_pct": null
   },
   "reposts": {
    "v": 0,
-   "change_pct": 0
+   "change_pct": null
   },
   "page_views": {
-   "v": 31,
-   "change_pct": -43.6
+   "v": 26,
+   "change_pct": -31.6
   },
   "unique_visitors": {
-   "v": 15,
-   "change_pct": -16.7
+   "v": 13,
+   "change_pct": -13.3
   }
  },
  "errors": [
@@ -472,21 +472,21 @@
   "YouTube views change % not shown (null)"
  ],
  "commentary": {
-  "vi": "Facebook kỳ 10/11–9/12 đạt 2.915 lượt xem, giảm 15,1% so với kỳ trước; tương tác còn 64 (-35,4%) và lượt ghé trang 230 (-64,1%). Instagram là điểm sáng: reach 516 (+27,1%), lượt xem 1.476 gần như đi ngang, tương tác 49 (-3,9%). LinkedIn có 710 lượt hiển thị (-39,1%) dù phản ứng tăng 12,5%. YouTube vừa cập nhật đến 12/12: 115 lượt xem trong 28 ngày (lần trước 100), vẫn 8 người đăng ký. Việc nên làm trước: kéo lại tương tác và lượt ghé trang Facebook.",
-  "en": "Facebook had 2,915 views for 10 Nov–9 Dec, down 15.1% on the prior period; interactions fell to 64 (-35.4%) and page visits to 230 (-64.1%). Instagram was the bright spot: reach was 516 (+27.1%), views were flat at 1,476 and interactions were 49 (-3.9%). LinkedIn had 710 impressions (-39.1%), although reactions rose 12.5%. YouTube is refreshed to 12 Dec: 115 views in 28 days (100 last time), still with 8 subscribers. First priority: win back Facebook interactions and page visits.",
+  "vi": "Instagram tiến bộ: reach 516 (+27,1%), lượt xem 1.476 và follower lên 58. Facebook có 2.915 lượt xem (-15,1%), tương tác giảm còn 64 (-35,4%) và lượt vào trang giảm 64,1%. LinkedIn yếu nhất: 586 lượt hiển thị (-40,9%), lượt xem trang -31,6%, chỉ +1 follower (143). YouTube có 115 lượt xem trong 28 ngày, giữ 8 subscriber.",
+  "en": "Instagram is improving: reach 516 (+27.1%), 1,476 views and followers up to 58. Facebook had 2,915 views (-15.1%), with interactions down to 64 (-35.4%) and page visits down 64.1%. LinkedIn is weakest: 586 impressions (-40.9%), page views -31.6% and just +1 follower (143). YouTube had 115 views in 28 days and holds 8 subscribers.",
   "by": "Claude (Mac)",
   "rating": "bad",
-  "verdict_vi": "Hiệu quả social yếu hơn kỳ trước: Facebook và LinkedIn giảm, chỉ reach Instagram tăng rõ.",
-  "verdict_en": "Social is weaker than the prior period: Facebook and LinkedIn fell, and only Instagram reach clearly grew.",
+  "verdict_vi": "Hiệu quả chung giảm: chỉ Instagram tăng, còn LinkedIn (-40,9% hiển thị) và Facebook (-35,4% tương tác) đi xuống.",
+  "verdict_en": "Overall performance fell: only Instagram grew, while LinkedIn (-40.9% impressions) and Facebook (-35.4% interactions) declined.",
   "actions_vi": [
-   "Facebook: thêm câu hỏi mời bình luận và link về trang trong bài, vì tương tác giảm 35,4% và lượt ghé trang giảm 64,1%",
-   "LinkedIn: đăng thêm dạng bài đang có phản ứng (+12,5%) để bù lượt hiển thị giảm 39,1%",
-   "Instagram: thêm lời mời theo dõi vào bài và bio để biến 516 reach thành người theo dõi (hiện 58)"
+   "Tăng nhịp đăng LinkedIn lên ít nhất 1 bài/tuần có câu hỏi mở để kéo bình luận (hiện 0 bình luận, 0 repost).",
+   "Dùng lại định dạng đang giúp Instagram tăng reach 27,1% cho Facebook để cứu tương tác (-35,4%).",
+   "Gắn link trang/CTA rõ ràng trong bài Facebook vì lượt vào trang giảm 64,1%."
   ],
   "actions_en": [
-   "Facebook: add a comment prompt and a page link to posts, as interactions fell 35.4% and page visits 64.1%",
-   "LinkedIn: publish more of the post types drawing reactions (+12.5%) to offset the 39.1% drop in impressions",
-   "Instagram: add a follow prompt to posts and the bio to turn 516 reach into followers (now 58)"
+   "Post on LinkedIn at least weekly with an open question to draw comments (currently 0 comments, 0 reposts).",
+   "Reuse the formats behind Instagram's +27.1% reach on Facebook to recover interactions (-35.4%).",
+   "Add a clear page link/CTA to Facebook posts, as page visits fell 64.1%."
   ]
  },
  "commentary_input": {
@@ -503,8 +503,8 @@
     "ig_interactions": 49,
     "yt_subscribers": 8,
     "yt_views_28d": 115,
-    "li_followers": 142,
-    "li_impressions": 710,
+    "li_followers": 143,
+    "li_impressions": 586,
     "change_pct_vs_prior_28d": {
      "fb_views": -15.1,
      "fb_viewers": 9.6,
@@ -514,12 +514,10 @@
      "ig_views": 0.3,
      "ig_reach": 27.1,
      "ig_interactions": -3.9,
-     "li_impressions": -39.1,
-     "li_reactions": 12.5,
-     "li_comments": 0,
-     "li_reposts": 0,
-     "li_page_views": -43.6,
-     "li_unique_visitors": -16.7
+     "li_impressions": -40.9,
+     "li_reactions": 0,
+     "li_page_views": -31.6,
+     "li_unique_visitors": -13.3
     }
    },
    "previous": {
@@ -557,7 +555,7 @@
   }
  },
  "notes": {
-  "vi": "Facebook kỳ 10/11–9/12 đạt 2.915 lượt xem, giảm 15,1% so với kỳ trước; tương tác còn 64 (-35,4%) và lượt ghé trang 230 (-64,1%). Instagram là điểm sáng: reach 516 (+27,1%), lượt xem 1.476 gần như đi ngang, tương tác 49 (-3,9%). LinkedIn có 710 lượt hiển thị (-39,1%) dù phản ứng tăng 12,5%. YouTube vừa cập nhật đến 12/12: 115 lượt xem trong 28 ngày (lần trước 100), vẫn 8 người đăng ký. Việc nên làm trước: kéo lại tương tác và lượt ghé trang Facebook.",
-  "en": "Facebook had 2,915 views for 10 Nov–9 Dec, down 15.1% on the prior period; interactions fell to 64 (-35.4%) and page visits to 230 (-64.1%). Instagram was the bright spot: reach was 516 (+27.1%), views were flat at 1,476 and interactions were 49 (-3.9%). LinkedIn had 710 impressions (-39.1%), although reactions rose 12.5%. YouTube is refreshed to 12 Dec: 115 views in 28 days (100 last time), still with 8 subscribers. First priority: win back Facebook interactions and page visits."
+  "vi": "Instagram tiến bộ: reach 516 (+27,1%), lượt xem 1.476 và follower lên 58. Facebook có 2.915 lượt xem (-15,1%), tương tác giảm còn 64 (-35,4%) và lượt vào trang giảm 64,1%. LinkedIn yếu nhất: 586 lượt hiển thị (-40,9%), lượt xem trang -31,6%, chỉ +1 follower (143). YouTube có 115 lượt xem trong 28 ngày, giữ 8 subscriber.",
+  "en": "Instagram is improving: reach 516 (+27.1%), 1,476 views and followers up to 58. Facebook had 2,915 views (-15.1%), with interactions down to 64 (-35.4%) and page visits down 64.1%. LinkedIn is weakest: 586 impressions (-40.9%), page views -31.6% and just +1 follower (143). YouTube had 115 views in 28 days and holds 8 subscribers."
  }
 }
