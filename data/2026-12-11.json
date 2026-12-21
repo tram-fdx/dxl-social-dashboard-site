@@ -8,8 +8,8 @@
  },
  "windows": {
   "meta": "2026-11-10 → 2026-12-09",
-  "youtube": "2026-11-19 → 2026-12-16",
-  "linkedin": "2026-11-17 → 2026-12-16"
+  "youtube": "2026-11-22 → 2026-12-19",
+  "linkedin": "2026-11-20 → 2026-12-19"
  },
  "facebook": {
   "followers": 119,
@@ -411,7 +411,7 @@
   "subscribers_net_28d": 0,
   "videos": null,
   "views_28d": {
-   "v": 114,
+   "v": 115,
    "change_pct": null
   },
   "watch_time_hours": 0.2,
@@ -440,14 +440,14 @@
   "source": "LinkedIn Page analytics (Chrome on Mac)",
   "stale": false,
   "followers": 143,
-  "new_followers_28d": 2,
+  "new_followers_28d": 1,
   "impressions": {
-   "v": 608,
-   "change_pct": -34.1
+   "v": 622,
+   "change_pct": -34.5
   },
   "reactions": {
-   "v": 24,
-   "change_pct": 4.3
+   "v": 21,
+   "change_pct": -30
   },
   "comments": {
    "v": 0,
@@ -458,12 +458,12 @@
    "change_pct": null
   },
   "page_views": {
-   "v": 27,
-   "change_pct": 0
+   "v": 29,
+   "change_pct": -14.7
   },
   "unique_visitors": {
-   "v": 14,
-   "change_pct": 27.3
+   "v": 12,
+   "change_pct": -14.3
   }
  },
  "errors": [
@@ -472,21 +472,21 @@
   "YouTube views change % not shown (null)"
  ],
  "commentary": {
-  "vi": "Instagram tăng tốt: lượt xem 1.476 (từ 806), reach 516 (+27,1% so với 28 ngày trước), thêm 2 follower lên 58. Facebook có 2.915 lượt xem nhưng tương tác giảm còn 64 (−35,4%) và lượt vào trang giảm 64,1%. LinkedIn 608 lần hiển thị (−34,1%) dù reaction tăng 4,3% và khách duy nhất tăng 27,3%. Nên tăng nhịp đăng LinkedIn và Facebook, lặp lại dạng bài đang kéo reach trên Instagram.",
-  "en": "Instagram grew well: views reached 1,476 (from 806), reach 516 (+27.1% vs the prior 28 days), and followers rose by 2 to 58. Facebook had 2,915 views, but interactions fell to 64 (−35.4%) and page visits dropped 64.1%. LinkedIn impressions were 608 (−34.1%) even though reactions rose 4.3% and unique visitors 27.3%. Post more often on LinkedIn and Facebook, reusing the formats that are driving Instagram reach.",
+  "vi": "Instagram tốt lên: reach 516 (+27,1%), lượt xem 1.476, thêm 2 follower lên 58. Facebook có 2.915 lượt xem (−15,1%) nhưng lượt ghé trang giảm 64,1% và tương tác giảm 35,4% còn 64. LinkedIn đạt 622 lượt hiển thị (−34,5%), 143 follower; YouTube 115 lượt xem/28 ngày. Nên dồn sức vào định dạng đang kéo reach trên Instagram và tăng tương tác trên Facebook.",
+  "en": "Instagram improved: reach 516 (+27.1%), 1,476 views and 2 more followers to 58. Facebook had 2,915 views (−15.1%) but page visits fell 64.1% and interactions fell 35.4% to 64. LinkedIn reached 622 impressions (−34.5%) with 143 followers; YouTube had 115 views in 28 days. Lean into the formats driving Instagram reach and lift Facebook engagement.",
   "by": "Claude (Mac)",
   "rating": "ok",
-  "verdict_vi": "Hiệu quả trung bình: Instagram tăng nhưng Facebook (tương tác −35,4%) và LinkedIn (hiển thị −34,1%) giảm.",
-  "verdict_en": "Mixed results: Instagram is up, but Facebook (interactions −35.4%) and LinkedIn (impressions −34.1%) are down.",
+  "verdict_vi": "Hiệu quả lẫn lộn: Instagram tăng reach, còn Facebook và LinkedIn giảm rõ so với 28 ngày trước.",
+  "verdict_en": "Mixed results: Instagram reach grew while Facebook and LinkedIn fell clearly against the prior 28 days.",
   "actions_vi": [
-   "Đăng LinkedIn ít nhất 3 bài/tuần để kéo lại 608 lần hiển thị (−34,1%).",
-   "Dùng lại dạng bài Instagram có reach cao (+27,1%) cho Facebook để cải thiện tương tác (−35,4%).",
-   "Thêm lời kêu gọi ghé trang trong bài Facebook vì lượt vào trang giảm 64,1%."
+   "Lặp lại 2-3 bài Instagram có reach cao nhất trong kỳ sang Facebook để kéo lại tương tác (−35,4%).",
+   "LinkedIn: thêm bài có câu hỏi/CTA bình luận vì lượt hiển thị −34,5% và reactions −30%.",
+   "Facebook: gắn link trang và CTA rõ trong bài để kéo lượt ghé trang (−64,1%)."
   ],
   "actions_en": [
-   "Post on LinkedIn at least 3 times a week to recover impressions (608, −34.1%).",
-   "Reuse the high-reach Instagram formats (+27.1%) on Facebook to lift interactions (−35.4%).",
-   "Add a visit-the-page call to action on Facebook posts, as page visits fell 64.1%."
+   "Repurpose the 2-3 highest-reach Instagram posts to Facebook to recover interactions (−35.4%).",
+   "LinkedIn: add posts with a question/comment CTA, as impressions are −34.5% and reactions −30%.",
+   "Facebook: add a clear page link and CTA in posts to lift page visits (−64.1%)."
   ]
  },
  "commentary_input": {
@@ -502,9 +502,9 @@
     "ig_reach": 516,
     "ig_interactions": 49,
     "yt_subscribers": 8,
-    "yt_views_28d": 114,
+    "yt_views_28d": 115,
     "li_followers": 143,
-    "li_impressions": 608,
+    "li_impressions": 622,
     "change_pct_vs_prior_28d": {
      "fb_views": -15.1,
      "fb_viewers": 9.6,
@@ -514,10 +514,10 @@
      "ig_views": 0.3,
      "ig_reach": 27.1,
      "ig_interactions": -3.9,
-     "li_impressions": -34.1,
-     "li_reactions": 4.3,
-     "li_page_views": 0,
-     "li_unique_visitors": 27.3
+     "li_impressions": -34.5,
+     "li_reactions": -30,
+     "li_page_views": -14.7,
+     "li_unique_visitors": -14.3
     }
    },
    "previous": {
@@ -555,7 +555,7 @@
   }
  },
  "notes": {
-  "vi": "Instagram tăng tốt: lượt xem 1.476 (từ 806), reach 516 (+27,1% so với 28 ngày trước), thêm 2 follower lên 58. Facebook có 2.915 lượt xem nhưng tương tác giảm còn 64 (−35,4%) và lượt vào trang giảm 64,1%. LinkedIn 608 lần hiển thị (−34,1%) dù reaction tăng 4,3% và khách duy nhất tăng 27,3%. Nên tăng nhịp đăng LinkedIn và Facebook, lặp lại dạng bài đang kéo reach trên Instagram.",
-  "en": "Instagram grew well: views reached 1,476 (from 806), reach 516 (+27.1% vs the prior 28 days), and followers rose by 2 to 58. Facebook had 2,915 views, but interactions fell to 64 (−35.4%) and page visits dropped 64.1%. LinkedIn impressions were 608 (−34.1%) even though reactions rose 4.3% and unique visitors 27.3%. Post more often on LinkedIn and Facebook, reusing the formats that are driving Instagram reach."
+  "vi": "Instagram tốt lên: reach 516 (+27,1%), lượt xem 1.476, thêm 2 follower lên 58. Facebook có 2.915 lượt xem (−15,1%) nhưng lượt ghé trang giảm 64,1% và tương tác giảm 35,4% còn 64. LinkedIn đạt 622 lượt hiển thị (−34,5%), 143 follower; YouTube 115 lượt xem/28 ngày. Nên dồn sức vào định dạng đang kéo reach trên Instagram và tăng tương tác trên Facebook.",
+  "en": "Instagram improved: reach 516 (+27.1%), 1,476 views and 2 more followers to 58. Facebook had 2,915 views (−15.1%) but page visits fell 64.1% and interactions fell 35.4% to 64. LinkedIn reached 622 impressions (−34.5%) with 143 followers; YouTube had 115 views in 28 days. Lean into the formats driving Instagram reach and lift Facebook engagement."
  }
 }
