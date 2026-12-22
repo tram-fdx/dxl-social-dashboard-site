@@ -1,7 +1,7 @@
 {
  "site": "DX Living — social dashboard",
  "description": "Lịch sử snapshot dashboard social theo ngày / Daily social dashboard snapshot history. Mỗi ngày một file data/YYYY-MM-DD.json + bản HTML đóng băng archive/YYYY-MM-DD.html.",
- "latest": "2026-12-11",
+ "latest": "2026-12-22",
  "snapshots": [
   {
    "date": "2026-07-23",
@@ -695,6 +695,13 @@
    "report": "archive/2026-12-11.html",
    "label_vi": "Instagram reach +27%, Facebook và LinkedIn đi xuống",
    "label_en": "Instagram reach +27%, Facebook and LinkedIn down"
+  },
+  {
+   "date": "2026-12-22",
+   "data": "data/2026-12-22.json",
+   "report": "index.html",
+   "label_vi": "FB views 2.915→3.001; IG reach 516→595; LI impressions 622 (không đổi)",
+   "label_en": "FB views 2,915→3,001; IG reach 516→595; LI impressions 622 (unchanged)"
   }
  ]
 }
