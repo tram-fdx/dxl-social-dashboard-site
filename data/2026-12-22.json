@@ -9,7 +9,7 @@
  "windows": {
   "meta": "2026-11-21 → 2026-12-20",
   "youtube": "2026-11-23 → 2026-12-20",
-  "linkedin": "2026-11-20 → 2026-12-19"
+  "linkedin": "2026-11-21 → 2026-12-20"
  },
  "facebook": {
   "followers": 120,
@@ -442,12 +442,12 @@
   "followers": 143,
   "new_followers_28d": 1,
   "impressions": {
-   "v": 622,
-   "change_pct": -34.5
+   "v": 620,
+   "change_pct": -31.6
   },
   "reactions": {
    "v": 21,
-   "change_pct": -30
+   "change_pct": -25
   },
   "comments": {
    "v": 0,
@@ -458,12 +458,12 @@
    "change_pct": null
   },
   "page_views": {
-   "v": 29,
-   "change_pct": -14.7
+   "v": 31,
+   "change_pct": -6.1
   },
   "unique_visitors": {
-   "v": 12,
-   "change_pct": -14.3
+   "v": 13,
+   "change_pct": 0
   }
  },
  "errors": [
@@ -473,8 +473,8 @@
   "LinkedIn window still 20 Nov–19 Dec, values identical to the previous snapshot (page had not rolled forward)"
  ],
  "commentary": {
-  "vi": "Facebook và Instagram đều tăng: Instagram reach 595 (+191,7%), lượt xem 1.578 (+43,2%), follower 60; Facebook lượt xem 3.001 (+2,7%), người xem 329 (+59,7%), video 3s 496 (+85,1%) nhưng lượt ghé trang giảm 41,3% còn 233 và tương tác giảm 12,8% còn 68. LinkedIn không đổi so với lần đọc trước (622 lượt hiển thị, 143 follower); YouTube 116 lượt xem/28 ngày.",
-  "en": "Both Facebook and Instagram grew: Instagram reach 595 (+191.7%), 1,578 views (+43.2%) and 60 followers; Facebook views 3,001 (+2.7%), viewers 329 (+59.7%) and 3-second video views 496 (+85.1%), but page visits fell 41.3% to 233 and interactions fell 12.8% to 68. LinkedIn is unchanged from the previous read (622 impressions, 143 followers); YouTube had 116 views in 28 days.",
+  "vi": "Facebook và Instagram đều tăng: Instagram reach 595 (+191,7%), lượt xem 1.578 (+43,2%), follower 60; Facebook lượt xem 3.001 (+2,7%), người xem 329 (+59,7%), video 3s 496 (+85,1%) nhưng lượt ghé trang giảm 41,3% còn 233 và tương tác giảm 12,8% còn 68. LinkedIn gần như đi ngang so với lần đọc trước (620 lượt hiển thị, trước 622) nhưng vẫn giảm 31,6% so với 30 ngày trước đó, 143 follower; YouTube 116 lượt xem/28 ngày.",
+  "en": "Both Facebook and Instagram grew: Instagram reach 595 (+191.7%), 1,578 views (+43.2%) and 60 followers; Facebook views 3,001 (+2.7%), viewers 329 (+59.7%) and 3-second video views 496 (+85.1%), but page visits fell 41.3% to 233 and interactions fell 12.8% to 68. LinkedIn is almost flat on the previous read (620 impressions, was 622) but still down 31.6% on the prior 30 days, with 143 followers; YouTube had 116 views in 28 days.",
   "by": "Claude (Mac)",
   "rating": "ok",
   "verdict_vi": "Khả quan: reach và lượt xem tăng mạnh trên Instagram và Facebook, nhưng lượt ghé trang và tương tác Facebook còn giảm.",
@@ -482,12 +482,12 @@
   "actions_vi": [
    "Facebook: các bài 16–18/12 chỉ có 0 reaction và 0 bình luận, nên thêm câu hỏi/CTA vào bài để kéo tương tác (−12,8%).",
    "Lặp lại định dạng video đang kéo video 3s (+85,1%) và reach Instagram (+191,7%) cho các bài kế tiếp.",
-   "LinkedIn: 0 bình luận, 0 repost và lượt hiển thị −34,5%; thêm bài có câu hỏi/CTA bình luận."
+   "LinkedIn: 0 bình luận, 0 repost và lượt hiển thị −31,6%; thêm bài có câu hỏi/CTA bình luận."
   ],
   "actions_en": [
    "Facebook: the 16–18 Dec posts drew 0 reactions and 0 comments, so add a question/CTA to lift interactions (−12.8%).",
    "Repeat the video formats behind 3-second views (+85.1%) and Instagram reach (+191.7%) in the next posts.",
-   "LinkedIn: 0 comments, 0 reposts and impressions −34.5%; add posts with a comment question/CTA."
+   "LinkedIn: 0 comments, 0 reposts and impressions −31.6%; add posts with a comment question/CTA."
   ]
  },
  "commentary_input": {
@@ -505,20 +505,21 @@
     "yt_subscribers": 8,
     "yt_views_28d": 116,
     "li_followers": 143,
-    "li_impressions": 622,
+    "li_impressions": 620,
     "change_pct_vs_prior_28d": {
      "fb_views": 2.7,
      "fb_viewers": 59.7,
      "fb_visits": -41.3,
      "fb_interactions": -12.8,
      "fb_video_3s": 85.1,
+     "fb_net_new_followers": -66.7,
      "ig_views": 43.2,
      "ig_reach": 191.7,
      "ig_interactions": 77.1,
-     "li_impressions": -34.5,
-     "li_reactions": -30,
-     "li_page_views": -14.7,
-     "li_unique_visitors": -14.3
+     "li_impressions": -31.6,
+     "li_reactions": -25,
+     "li_page_views": -6.1,
+     "li_unique_visitors": 0
     }
    },
    "previous": {
@@ -554,7 +555,7 @@
   }
  },
  "notes": {
-  "vi": "Facebook và Instagram đều tăng: Instagram reach 595 (+191,7%), lượt xem 1.578 (+43,2%), follower 60; Facebook lượt xem 3.001 (+2,7%), người xem 329 (+59,7%), video 3s 496 (+85,1%) nhưng lượt ghé trang giảm 41,3% còn 233 và tương tác giảm 12,8% còn 68. LinkedIn không đổi so với lần đọc trước (622 lượt hiển thị, 143 follower); YouTube 116 lượt xem/28 ngày.",
-  "en": "Both Facebook and Instagram grew: Instagram reach 595 (+191.7%), 1,578 views (+43.2%) and 60 followers; Facebook views 3,001 (+2.7%), viewers 329 (+59.7%) and 3-second video views 496 (+85.1%), but page visits fell 41.3% to 233 and interactions fell 12.8% to 68. LinkedIn is unchanged from the previous read (622 impressions, 143 followers); YouTube had 116 views in 28 days."
+  "vi": "Facebook và Instagram đều tăng: Instagram reach 595 (+191,7%), lượt xem 1.578 (+43,2%), follower 60; Facebook lượt xem 3.001 (+2,7%), người xem 329 (+59,7%), video 3s 496 (+85,1%) nhưng lượt ghé trang giảm 41,3% còn 233 và tương tác giảm 12,8% còn 68. LinkedIn gần như đi ngang so với lần đọc trước (620 lượt hiển thị, trước 622) nhưng vẫn giảm 31,6% so với 30 ngày trước đó, 143 follower; YouTube 116 lượt xem/28 ngày.",
+  "en": "Both Facebook and Instagram grew: Instagram reach 595 (+191.7%), 1,578 views (+43.2%) and 60 followers; Facebook views 3,001 (+2.7%), viewers 329 (+59.7%) and 3-second video views 496 (+85.1%), but page visits fell 41.3% to 233 and interactions fell 12.8% to 68. LinkedIn is almost flat on the previous read (620 impressions, was 622) but still down 31.6% on the prior 30 days, with 143 followers; YouTube had 116 views in 28 days."
  }
 }
