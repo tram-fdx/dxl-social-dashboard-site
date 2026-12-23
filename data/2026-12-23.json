@@ -9,7 +9,7 @@
  "windows": {
   "meta": "2026-11-22 → 2026-12-21",
   "youtube": "2026-11-24 → 2026-12-21",
-  "linkedin": "2026-11-21 → 2026-12-20"
+  "linkedin": "2026-11-22 → 2026-12-21"
  },
  "facebook": {
   "followers": 120,
@@ -442,15 +442,15 @@
   "followers": 143,
   "new_followers_28d": 1,
   "impressions": {
-   "v": 620,
-   "change_pct": -31.6
+   "v": 618,
+   "change_pct": -28.4
   },
   "reactions": {
    "v": 21,
-   "change_pct": -25
+   "change_pct": -22.2
   },
   "comments": {
-   "v": 0,
+   "v": 2,
    "change_pct": null
   },
   "reposts": {
@@ -459,11 +459,11 @@
   },
   "page_views": {
    "v": 31,
-   "change_pct": -6.1
+   "change_pct": 6.9
   },
   "unique_visitors": {
    "v": 13,
-   "change_pct": 0
+   "change_pct": 18.2
   }
  },
  "errors": [
@@ -473,21 +473,21 @@
   "LinkedIn window still 21 Nov–20 Dec, values identical to the previous snapshot (page had not rolled forward)"
  ],
  "commentary": {
-  "vi": "Facebook lượt xem 2.955 (+6,1%), người xem 330 (+64,2%) và video 3s 496 (+88,6%), nhưng lượt ghé trang giảm 38,7% còn 230 và tương tác giảm 12% còn 66. Instagram tiếp tục tăng: reach 595 (+193,1%), lượt xem 1.556 (+45,7%), 60 follower. LinkedIn chưa cập nhật cửa sổ mới (620 lượt hiển thị, −31,6%, 143 follower); YouTube 78 lượt xem/28 ngày, 8 subscriber.",
-  "en": "Facebook views 2,955 (+6.1%), viewers 330 (+64.2%) and 3-second video views 496 (+88.6%), but page visits fell 38.7% to 230 and interactions fell 12% to 66. Instagram kept growing: reach 595 (+193.1%), views 1,556 (+45.7%), 60 followers. LinkedIn has not rolled to a new window (620 impressions, −31.6%, 143 followers); YouTube had 78 views in 28 days and 8 subscribers.",
+  "vi": "Instagram tăng tốt nhất: lượt xem +45,7% và tiếp cận +193,1% so với 28 ngày trước đó. Facebook có 2.955 lượt xem (+6,1%) nhưng lượt ghé trang giảm 38,7%. LinkedIn còn 618 lượt hiển thị (−28,4%), dù khách ghé trang tăng 18,2%. YouTube giảm từ 116 xuống 78 lượt xem 28 ngày so với lần đọc trước.",
+  "en": "Instagram grew most: views +45.7% and reach +193.1% against the prior 28 days. Facebook had 2,955 views (+6.1%), but page visits fell 38.7%. LinkedIn is down to 618 impressions (−28.4%), although unique visitors rose 18.2%. YouTube’s 28-day views fell from 116 to 78 since the previous reading.",
   "by": "Claude (Mac)",
   "rating": "ok",
-  "verdict_vi": "Khả quan: Instagram và video Facebook tăng mạnh, nhưng lượt ghé trang và tương tác Facebook còn giảm; LinkedIn và YouTube yếu.",
-  "verdict_en": "Positive: Instagram and Facebook video grew strongly, while Facebook page visits and interactions still fell; LinkedIn and YouTube are weak.",
+  "verdict_vi": "Tiếp cận trên Instagram và Facebook tăng, nhưng lượt ghé trang Facebook và hiển thị LinkedIn giảm.",
+  "verdict_en": "Reach is growing on Instagram and Facebook, but Facebook visits and LinkedIn impressions are down.",
   "actions_vi": [
-   "Facebook: 3 trong 4 bài gần nhất không có reaction hay bình luận, nên thêm câu hỏi/CTA để kéo tương tác (−12%).",
-   "Lặp lại định dạng video đang kéo video 3s (+88,6%) và reach Instagram (+193,1%) cho các bài kế tiếp.",
-   "LinkedIn: 0 bình luận, 0 repost và lượt hiển thị −31,6%; thêm bài có câu hỏi/CTA bình luận."
+   "Đăng lại 2 nội dung Instagram có tương tác cao nhất dưới dạng video dọc cho YouTube Shorts.",
+   "Thêm lời mời ghé trang hoặc link website vào bài Facebook để kéo lại lượt ghé (−38,7%).",
+   "LinkedIn: thử bài kể chuyện dự án có gắn tên người thật để tăng hiển thị và reactions (−22,2%)."
   ],
   "actions_en": [
-   "Facebook: 3 of the 4 latest posts drew no reactions or comments, so add a question/CTA to lift interactions (−12%).",
-   "Repeat the video formats behind 3-second views (+88.6%) and Instagram reach (+193.1%) in the next posts.",
-   "LinkedIn: 0 comments, 0 reposts and impressions −31.6%; add posts with a comment question/CTA."
+   "Rework the 2 Instagram posts with the most interactions as vertical YouTube Shorts.",
+   "Add a page or website call to action to Facebook posts to win back visits (−38.7%).",
+   "LinkedIn: try project stories that name real people to lift impressions and reactions (−22.2%)."
   ]
  },
  "commentary_input": {
@@ -505,7 +505,7 @@
     "yt_subscribers": 8,
     "yt_views_28d": 78,
     "li_followers": 143,
-    "li_impressions": 620,
+    "li_impressions": 618,
     "change_pct_vs_prior_28d": {
      "fb_views": 6.1,
      "fb_viewers": 64.2,
@@ -516,10 +516,10 @@
      "ig_views": 45.7,
      "ig_reach": 193.1,
      "ig_interactions": 78.1,
-     "li_impressions": -31.6,
-     "li_reactions": -25,
-     "li_page_views": -6.1,
-     "li_unique_visitors": 0
+     "li_impressions": -28.4,
+     "li_reactions": -22.2,
+     "li_page_views": 6.9,
+     "li_unique_visitors": 18.2
     }
    },
    "previous": {
@@ -556,7 +556,7 @@
   }
  },
  "notes": {
-  "vi": "Facebook lượt xem 2.955 (+6,1%), người xem 330 (+64,2%) và video 3s 496 (+88,6%), nhưng lượt ghé trang giảm 38,7% còn 230 và tương tác giảm 12% còn 66. Instagram tiếp tục tăng: reach 595 (+193,1%), lượt xem 1.556 (+45,7%), 60 follower. LinkedIn chưa cập nhật cửa sổ mới (620 lượt hiển thị, −31,6%, 143 follower); YouTube 78 lượt xem/28 ngày, 8 subscriber.",
-  "en": "Facebook views 2,955 (+6.1%), viewers 330 (+64.2%) and 3-second video views 496 (+88.6%), but page visits fell 38.7% to 230 and interactions fell 12% to 66. Instagram kept growing: reach 595 (+193.1%), views 1,556 (+45.7%), 60 followers. LinkedIn has not rolled to a new window (620 impressions, −31.6%, 143 followers); YouTube had 78 views in 28 days and 8 subscribers."
+  "vi": "Instagram tăng tốt nhất: lượt xem +45,7% và tiếp cận +193,1% so với 28 ngày trước đó. Facebook có 2.955 lượt xem (+6,1%) nhưng lượt ghé trang giảm 38,7%. LinkedIn còn 618 lượt hiển thị (−28,4%), dù khách ghé trang tăng 18,2%. YouTube giảm từ 116 xuống 78 lượt xem 28 ngày so với lần đọc trước.",
+  "en": "Instagram grew most: views +45.7% and reach +193.1% against the prior 28 days. Facebook had 2,955 views (+6.1%), but page visits fell 38.7%. LinkedIn is down to 618 impressions (−28.4%), although unique visitors rose 18.2%. YouTube’s 28-day views fell from 116 to 78 since the previous reading."
  }
 }
