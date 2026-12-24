@@ -1,7 +1,7 @@
 {
  "site": "DX Living — social dashboard",
  "description": "Lịch sử snapshot dashboard social theo ngày / Daily social dashboard snapshot history. Mỗi ngày một file data/YYYY-MM-DD.json + bản HTML đóng băng archive/YYYY-MM-DD.html.",
- "latest": "2026-12-23",
+ "latest": "2026-12-24",
  "snapshots": [
   {
    "date": "2026-07-23",
@@ -709,6 +709,13 @@
    "report": "index.html",
    "label_vi": "Instagram tăng mạnh, LinkedIn và YouTube yếu",
    "label_en": "Instagram up strongly, LinkedIn and YouTube weak"
+  },
+  {
+   "date": "2026-12-24",
+   "data": "data/2026-12-24.json",
+   "report": "archive/2026-12-24.html",
+   "label_vi": "24/12/2026 — FB 3.042 views (▲15,9%), IG 1.589 views (▲52,9%), LinkedIn 682 impressions; cả bốn kênh đọc trực tiếp (YouTube top videos null)",
+   "label_en": "24 Dec 2026 — FB 3,042 views (▲15.9%), IG 1,589 views (▲52.9%), LinkedIn 682 impressions; all four channels read live (YouTube top videos null)"
   }
  ]
 }
