@@ -1,0 +1,568 @@
+{
+ "date": "2026-12-29",
+ "site": "DX Living — social (Facebook / Instagram / YouTube / LinkedIn)",
+ "provenance": "Read live in Chrome on Mac, 2026-12-29 (Meta Business Suite insights overview FB+IG + home followers, YouTube Studio channel insights overview, LinkedIn admin analytics updates/followers/visitors). Meta UI window 30 days (28 Nov–27 Dec), 30 daily values stored; FB totals reconcile with daily series (views 2,725 = tile 2.7K; visits 199; interactions 75; 3s views 488); IG views 1,478 = 490 followers + 988 non-followers; IG interactions 60 = series sum. Change % direction decoded from label colour (FB/IG) / DOM class (LinkedIn). Instagram profile page not opened (needs login in this browser) so IG following/posts_total are null; IG per-post list empty in Meta UI. YouTube Studio window 30 Nov–27 Dec: only the overview's top-3 content read (top-10 table, Shorts/long-form split, video counts not read -> null). LinkedIn change % for impressions/reactions/page views/visitors from DOM trend classes. No API.",
+ "window": {
+  "vi": "30 ngày qua (Meta): 28/11 – 27/12/2026",
+  "en": "Last 30 days (Meta): 28 Nov – 27 Dec 2026"
+ },
+ "windows": {
+  "meta": "2026-11-28 → 2026-12-27",
+  "youtube": "2026-11-30 → 2026-12-27",
+  "linkedin": "2026-11-28 → 2026-12-27"
+ },
+ "facebook": {
+  "followers": 120,
+  "page_likes": 120,
+  "views": {
+   "v": 2725,
+   "change_pct": -0.3
+  },
+  "viewers": {
+   "v": 387,
+   "change_pct": 126.3
+  },
+  "visits": {
+   "v": 199,
+   "change_pct": -23.8
+  },
+  "interactions": {
+   "v": 75,
+   "change_pct": 21.0
+  },
+  "video_3s": {
+   "v": 488,
+   "change_pct": 75.5
+  },
+  "follows": 1,
+  "unfollows": 0,
+  "net_new_followers": {
+   "v": 1,
+   "change_pct": -50.0
+  },
+  "daily_dates": [
+   "2026-11-28",
+   "2026-11-29",
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06",
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-14",
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18",
+   "2026-12-19",
+   "2026-12-20",
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-25",
+   "2026-12-26",
+   "2026-12-27"
+  ],
+  "daily": {
+   "views": [
+    15,
+    5,
+    56,
+    154,
+    217,
+    170,
+    136,
+    45,
+    189,
+    55,
+    203,
+    130,
+    104,
+    99,
+    63,
+    79,
+    249,
+    109,
+    84,
+    123,
+    81,
+    30,
+    21,
+    57,
+    87,
+    66,
+    21,
+    40,
+    24,
+    13
+   ],
+   "visits": [
+    1,
+    4,
+    14,
+    5,
+    16,
+    7,
+    0,
+    0,
+    23,
+    2,
+    21,
+    15,
+    21,
+    0,
+    0,
+    28,
+    18,
+    13,
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    1,
+    0,
+    0
+   ],
+   "interactions": [
+    0,
+    0,
+    0,
+    9,
+    9,
+    2,
+    5,
+    0,
+    4,
+    2,
+    6,
+    3,
+    3,
+    3,
+    3,
+    0,
+    5,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    5,
+    5,
+    0,
+    1,
+    0,
+    0
+   ],
+   "video_3s": [
+    0,
+    2,
+    3,
+    51,
+    71,
+    19,
+    36,
+    6,
+    16,
+    11,
+    43,
+    34,
+    13,
+    33,
+    9,
+    14,
+    45,
+    8,
+    5,
+    30,
+    0,
+    1,
+    4,
+    4,
+    13,
+    10,
+    2,
+    4,
+    1,
+    0
+   ]
+  },
+  "top_posts_metric": "views",
+  "top_posts": [
+   {
+    "d": "2026-12-24 09:00",
+    "t": "Merry Christmas from all of us at DX Living.",
+    "url": null,
+    "reach": 19,
+    "react": 0,
+    "com": 0,
+    "sh": 0
+   },
+   {
+    "d": "2026-12-22 16:15",
+    "t": "Thank you to every family and client who let us be part of their home this year.",
+    "url": null,
+    "reach": 37,
+    "react": 5,
+    "com": 0,
+    "sh": 0
+   },
+   {
+    "d": "2026-12-18 08:00",
+    "t": "3D visualisation matters just as much for a single room as it does for an entire home.",
+    "url": null,
+    "reach": 39,
+    "react": 1,
+    "com": 0,
+    "sh": 1
+   },
+   {
+    "d": "2026-12-17 15:00",
+    "t": "Where will the AC condensers go?",
+    "url": null,
+    "reach": 64,
+    "react": 1,
+    "com": 0,
+    "sh": 0
+   },
+   {
+    "d": "2026-12-17 08:00",
+    "t": "A skylight starts as a roof decision.",
+    "url": null,
+    "reach": 28,
+    "react": 1,
+    "com": 0,
+    "sh": 1
+   }
+  ],
+  "views_from_followers_pct": 44.3,
+  "views_from_non_followers_pct": 55.7,
+  "watch_time": "3h23m (+106.2%)",
+  "conversations": 0,
+  "new_contacts": 0
+ },
+ "instagram": {
+  "followers": 61,
+  "following": null,
+  "posts_total": null,
+  "views": {
+   "v": 1478,
+   "change_pct": 43.5
+  },
+  "reach": {
+   "v": 546,
+   "change_pct": 110.0
+  },
+  "interactions": {
+   "v": 60,
+   "change_pct": 130.8
+  },
+  "profile_views": {
+   "v": null,
+   "change_pct": null
+  },
+  "views_from_followers_pct": 33.2,
+  "views_from_non_followers_pct": 66.8,
+  "reach_from_followers_pct": 4.6,
+  "reach_from_non_followers_pct": 96.9,
+  "reach_from_followers": 25,
+  "reach_from_non_followers": 529,
+  "daily": {
+   "reach": [
+    0,
+    0,
+    0,
+    40,
+    108,
+    2,
+    148,
+    10,
+    3,
+    20,
+    98,
+    9,
+    28,
+    101,
+    61,
+    4,
+    14,
+    8,
+    8,
+    20,
+    3,
+    1,
+    1,
+    1,
+    21,
+    6,
+    3,
+    4,
+    0,
+    2
+   ],
+   "views": [
+    0,
+    1,
+    13,
+    53,
+    309,
+    86,
+    191,
+    28,
+    46,
+    38,
+    131,
+    33,
+    43,
+    153,
+    81,
+    22,
+    38,
+    32,
+    49,
+    46,
+    11,
+    1,
+    4,
+    9,
+    34,
+    13,
+    5,
+    5,
+    0,
+    3
+   ],
+   "interactions": [
+    0,
+    0,
+    2,
+    4,
+    5,
+    0,
+    9,
+    1,
+    0,
+    4,
+    2,
+    2,
+    4,
+    13,
+    0,
+    1,
+    2,
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    3,
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "daily_dates": [
+   "2026-11-28",
+   "2026-11-29",
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06",
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-14",
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18",
+   "2026-12-19",
+   "2026-12-20",
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-25",
+   "2026-12-26",
+   "2026-12-27"
+  ],
+  "top_posts_metric": "reach",
+  "top_posts": []
+ },
+ "youtube": {
+  "subscribers": 8,
+  "subscribers_net_28d": 0,
+  "videos": null,
+  "views_28d": {
+   "v": 65,
+   "change_pct": null
+  },
+  "watch_time_hours": 0.2,
+  "shorts_views": null,
+  "long_form_views": null,
+  "top_videos": [
+   {
+    "t": "Willoworks calls this wall a masterpiece.",
+    "views": 21
+   },
+   {
+    "t": "Not a single rock went into this rock wall.",
+    "views": 20
+   },
+   {
+    "t": "This backyard has a roof, and it opens across 11 metres",
+    "views": 5
+   }
+  ],
+  "source": "YouTube Studio (Chrome on Mac)"
+ },
+ "linkedin": {
+  "source": "LinkedIn Page analytics (Chrome on Mac)",
+  "stale": false,
+  "followers": 141,
+  "new_followers_28d": 1,
+  "impressions": {
+   "v": 696,
+   "change_pct": -6.6
+  },
+  "reactions": {
+   "v": 20,
+   "change_pct": -23.1
+  },
+  "comments": {
+   "v": 2,
+   "change_pct": null
+  },
+  "reposts": {
+   "v": 0,
+   "change_pct": null
+  },
+  "page_views": {
+   "v": 60,
+   "change_pct": 150.0
+  },
+  "unique_visitors": {
+   "v": 18,
+   "change_pct": 63.6
+  }
+ },
+ "errors": [
+  "IG following, posts_total and profile_views not readable (instagram.com needs a login in this browser; Meta UI shows no profile views) (null)",
+  "IG per-post list not available in Meta UI (top_posts empty)",
+  "YouTube views change % not shown (null)",
+  "YouTube top-10 table, Shorts/long-form split and video counts not read this run (null); only the overview top-3 content read"
+ ],
+ "commentary": {
+  "vi": "Facebook 2.725 lượt xem (−0,3%) nhưng người xem tăng +126,3% lên 387; lượt ghé trang giảm 23,8%. Instagram 1.478 lượt xem (+43,5%), tiếp cận 546 (+110%). LinkedIn 696 lượt hiển thị (−6,6%), 141 follower; lượt xem trang +150%. YouTube 65 lượt xem 28 ngày.",
+  "en": "Facebook had 2,725 views (−0.3%) while viewers rose +126.3% to 387; page visits fell 23.8%. Instagram had 1,478 views (+43.5%) and reach of 546 (+110%). LinkedIn had 696 impressions (−6.6%), 141 followers and page views +150%. YouTube had 65 views in 28 days.",
+  "by": "Claude (Mac)",
+  "rating": "ok",
+  "verdict_vi": "Instagram và người xem Facebook tiếp tục tăng; lượt ghé trang Facebook và tương tác LinkedIn còn giảm.",
+  "verdict_en": "Instagram and Facebook viewers keep growing; Facebook visits and LinkedIn reactions are still down.",
+  "actions_vi": [
+   "Đăng lại 2 nội dung Instagram có tương tác cao nhất dưới dạng video dọc cho YouTube Shorts.",
+   "Thêm lời mời ghé trang hoặc link website vào bài Facebook để kéo lại lượt ghé (−23,8%).",
+   "LinkedIn: thử bài kể chuyện dự án có gắn tên người thật để nâng reactions (−23,1%)."
+  ],
+  "actions_en": [
+   "Rework the 2 Instagram posts with the most interactions as vertical YouTube Shorts.",
+   "Add a page or website call to action to Facebook posts to win back visits (−23.8%).",
+   "LinkedIn: try project stories that name real people to lift reactions (−23.1%)."
+  ]
+ },
+ "commentary_input": {
+  "report": "Social media",
+  "summary": {
+   "today": {
+    "fb_followers": 120,
+    "fb_views": 2725,
+    "fb_interactions": 75,
+    "fb_visits": 199,
+    "ig_followers": 61,
+    "ig_views": 1478,
+    "ig_reach": 546,
+    "ig_interactions": 60,
+    "yt_subscribers": 8,
+    "yt_views_28d": 65,
+    "li_followers": 141,
+    "li_impressions": 696,
+    "change_pct_vs_prior_28d": {
+     "fb_views": -0.3,
+     "fb_viewers": 126.3,
+     "fb_visits": -23.8,
+     "fb_interactions": 21.0,
+     "fb_video_3s": 75.5,
+     "fb_net_new_followers": -50.0,
+     "ig_views": 43.5,
+     "ig_reach": 110.0,
+     "ig_interactions": 130.8,
+     "li_impressions": -6.6,
+     "li_reactions": -23.1,
+     "li_page_views": 150.0,
+     "li_unique_visitors": 63.6
+    }
+   },
+   "previous": {
+    "fb_followers": 120,
+    "fb_views": 2942,
+    "fb_interactions": 74,
+    "fb_visits": 229,
+    "ig_followers": 61,
+    "ig_views": 1521,
+    "ig_reach": 546,
+    "ig_interactions": 59,
+    "yt_subscribers": 8,
+    "yt_views_28d": 66,
+    "li_followers": 142,
+    "li_impressions": 698,
+    "change_pct_vs_prior_28d": {
+     "fb_views": 7.3,
+     "fb_viewers": 85.1,
+     "fb_visits": -34.0,
+     "fb_interactions": 8.8,
+     "fb_video_3s": 78.4,
+     "fb_net_new_followers": -66.7,
+     "ig_views": 38.9,
+     "ig_reach": 111.6,
+     "ig_interactions": 96.7,
+     "li_impressions": -21.8,
+     "li_reactions": -25.9,
+     "li_page_views": 0.0,
+     "li_unique_visitors": 8.3
+    }
+   },
+   "window": "2026-11-28 → 2026-12-27",
+   "collection_errors": []
+  }
+ },
+ "notes": {
+  "vi": "Facebook 2.725 lượt xem (−0,3%) nhưng người xem tăng +126,3% lên 387; lượt ghé trang giảm 23,8%. Instagram 1.478 lượt xem (+43,5%), tiếp cận 546 (+110%). LinkedIn 696 lượt hiển thị (−6,6%), 141 follower; lượt xem trang +150%. YouTube 65 lượt xem 28 ngày.",
+  "en": "Facebook had 2,725 views (−0.3%) while viewers rose +126.3% to 387; page visits fell 23.8%. Instagram had 1,478 views (+43.5%) and reach of 546 (+110%). LinkedIn had 696 impressions (−6.6%), 141 followers and page views +150%. YouTube had 65 views in 28 days."
+ }
+}

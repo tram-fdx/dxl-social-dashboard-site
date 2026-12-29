@@ -1,7 +1,7 @@
 {
  "site": "DX Living — social dashboard",
  "description": "Lịch sử snapshot dashboard social theo ngày / Daily social dashboard snapshot history. Mỗi ngày một file data/YYYY-MM-DD.json + bản HTML đóng băng archive/YYYY-MM-DD.html.",
- "latest": "2026-12-25",
+ "latest": "2026-12-29",
  "snapshots": [
   {
    "date": "2026-07-23",
@@ -720,9 +720,16 @@
   {
    "date": "2026-12-25",
    "data": "data/2026-12-25.json",
-   "report": "index.html",
+   "report": "archive/2026-12-25.html",
    "label_vi": "25/12/2026 — FB 2.942 views (▲7,3%), IG 1.521 views (▲38,9%), LinkedIn 698 impressions; cả bốn kênh đọc trực tiếp (YouTube chỉ top 3, top 10 null)",
    "label_en": "25 Dec 2026 — FB 2,942 views (▲7.3%), IG 1,521 views (▲38.9%), LinkedIn 698 impressions; all four channels read live (YouTube top-3 only, top-10 null)"
+  },
+  {
+   "date": "2026-12-29",
+   "data": "data/2026-12-29.json",
+   "report": "index.html",
+   "label_vi": "29/12/2026 — FB 2.725 views (▼0,3%), IG 1.478 views (▲43,5%), LinkedIn 696 impressions; cả bốn kênh đọc trực tiếp (YouTube chỉ top 3, top 10 null)",
+   "label_en": "29 Dec 2026 — FB 2,725 views (▼0.3%), IG 1,478 views (▲43.5%), LinkedIn 696 impressions; all four channels read live (YouTube top-3 only, top-10 null)"
   }
  ]
 }
