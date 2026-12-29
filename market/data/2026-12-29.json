@@ -1,0 +1,667 @@
+{
+ "date": "2026-12-29",
+ "scanned_at": "2026-12-29 (Chrome on Mac; LinkedIn 28 Nov – 27 Dec)",
+ "brands": {
+  "dxl": {
+   "label": "DX Living — luxury residential visualisation",
+   "linkedin": {
+    "window": "28 Nov – 27 Dec 2026",
+    "rows": [
+     {
+      "name": "DX Living",
+      "slug": "dxliving",
+      "followers": 141,
+      "new_followers": 1,
+      "new_followers_chg_pct": -66.7,
+      "posts": 13,
+      "posts_chg_pct": -23.5,
+      "comments": 1,
+      "comments_chg_pct": null,
+      "reactions": 20,
+      "reactions_chg_pct": -23.1,
+      "you": true
+     },
+     {
+      "name": "Solid Support Pty Ltd",
+      "slug": "solidsupportaustralia",
+      "followers": 3534,
+      "new_followers": 12,
+      "new_followers_chg_pct": -74.5,
+      "posts": 2,
+      "posts_chg_pct": -81.8,
+      "comments": 0,
+      "comments_chg_pct": -100,
+      "reactions": 37,
+      "reactions_chg_pct": -81.2
+     },
+     {
+      "name": "FeelDX (sister page)",
+      "slug": "feeldx",
+      "followers": 3145,
+      "new_followers": 5,
+      "new_followers_chg_pct": -28.6,
+      "posts": 9,
+      "posts_chg_pct": -25,
+      "comments": 1,
+      "comments_chg_pct": null,
+      "reactions": 22,
+      "reactions_chg_pct": -48.8
+     },
+     {
+      "name": "WILLOWORKS PTY LTD",
+      "slug": "willoworks-pty-ltd",
+      "followers": 221,
+      "new_followers": 0,
+      "new_followers_chg_pct": null,
+      "posts": 0,
+      "posts_chg_pct": null,
+      "comments": 0,
+      "comments_chg_pct": null,
+      "reactions": 0,
+      "reactions_chg_pct": null
+     },
+     {
+      "name": "PREMIER3D",
+      "slug": "premier3d",
+      "src": "public",
+      "followers": 135,
+      "new_followers": 0,
+      "posts": 0,
+      "reactions": 0,
+      "comments": 0,
+      "new_followers_since": "2026-12-27"
+     },
+     {
+      "name": "Harp Collective",
+      "slug": "harp-collective",
+      "src": "public",
+      "followers": 260,
+      "new_followers": 0,
+      "posts": 0,
+      "reactions": 0,
+      "comments": 0,
+      "new_followers_since": "2026-12-27"
+     },
+     {
+      "name": "Shadowlab",
+      "slug": "shadowlab",
+      "src": "public",
+      "followers": 141,
+      "new_followers": 0,
+      "posts": 0,
+      "reactions": 0,
+      "comments": 0,
+      "new_followers_since": "2026-12-27"
+     },
+     {
+      "name": "Studio Jam",
+      "slug": "studiojam",
+      "src": "public",
+      "followers": 272,
+      "new_followers": 0,
+      "posts": 0,
+      "reactions": 0,
+      "comments": 0,
+      "new_followers_since": "2026-12-27"
+     },
+     {
+      "name": "Urban Angles",
+      "slug": "urban-angles",
+      "src": "public",
+      "followers": 1600,
+      "new_followers": 0,
+      "posts": 2,
+      "reactions": 18,
+      "comments": 2,
+      "new_followers_since": "2026-12-27"
+     }
+    ]
+   },
+   "note_en": "DR kept from an earlier scan (not re-read today). Google list skips facebook.com. Google still alternates between two result sets: on 29 Dec the first load gave the other set (3D Design Studios, 3D Space Design, Laurent Visuals, CKI) and the second gave the same set as 26–27 Dec; the table uses the second so it compares with 27 Dec. DXL is in neither. Public-post reactions were read from the post buttons on 29 Dec.",
+   "note_vi": "DR giữ số cũ (hôm nay không đọc lại). Google bỏ facebook.com. Google vẫn luân phiên hai bộ kết quả: sáng 29/12 lần tải đầu ra bộ kia (3D Design Studios, 3D Space Design, Laurent Visuals, CKI), lần tải sau ra bộ giống 26–27/12; bảng dùng lần sau để so được với 27/12. DXL không có trong cả hai bộ. Reactions bài công khai đọc từ nút dưới bài ngày 29/12.",
+   "top_posts": [
+    {
+     "company": "Urban Angles",
+     "age": "3w",
+     "format": "video case study",
+     "react": 8,
+     "com": 2,
+     "rep": 0,
+     "text": "There's more to a completed building than what you see. This video explores the story behind Victoria Golf Club’s maintenance facility with McCollSmith",
+     "tactic_vi": "Video kể câu chuyện dự án đã hoàn thành cùng đối tác.",
+     "tactic_en": "Video telling a finished project's story with a partner."
+    },
+    {
+     "company": "Urban Angles",
+     "age": "5d",
+     "format": "year-end round-up",
+     "react": 10,
+     "com": 0,
+     "rep": 0,
+     "text": "As 2026 comes to a close, here's a look at some of the standout properties we've had the pleasure of capturing this year.",
+     "tactic_vi": "Tổng kết công trình nổi bật trong năm, kèm lời cảm ơn khách hàng.",
+     "tactic_en": "Round-up of the year's standout properties with a client thank-you."
+    },
+    {
+     "company": "Solid Support",
+     "age": "2w",
+     "format": "year-end thank-you",
+     "react": 10,
+     "com": 0,
+     "rep": 0,
+     "text": "2026 was our 33rd year in business. Thank you to our clients, partners and industry colleagues for another great year.",
+     "tactic_vi": "Cảm ơn cuối năm, kèm lịch nghỉ và mốc 33 năm hoạt động.",
+     "tactic_en": "Year-end thank-you with holiday hours and the 33-year mark."
+    }
+   ],
+   "web": {
+    "keywords": [
+     "3d architectural rendering melbourne"
+    ],
+    "sites": [
+     {
+      "domain": "dxliving.com",
+      "dr": 0,
+      "pos": {},
+      "note": "Still not on page 1",
+      "you": true
+     },
+     {
+      "domain": "premier3d.com.au",
+      "dr": 13,
+      "pos": {
+       "3d architectural rendering melbourne": 1
+      },
+      "note": "Holds #1"
+     },
+     {
+      "domain": "studiojam.com.au",
+      "dr": null,
+      "pos": {
+       "3d architectural rendering melbourne": 2
+      },
+      "note": "Holds #2"
+     },
+     {
+      "domain": "cleanpix.com.au",
+      "dr": null,
+      "pos": {
+       "3d architectural rendering melbourne": 3
+      },
+      "note": "Holds #3"
+     },
+     {
+      "domain": "shadowlab.com.au",
+      "dr": null,
+      "pos": {},
+      "note": "Not seen today or on 27 Dec"
+     },
+     {
+      "domain": "harpcollective.com.au",
+      "dr": 4.1,
+      "pos": {
+       "3d architectural rendering melbourne": 4
+      },
+      "note": "Holds #4"
+     },
+     {
+      "domain": "urbanangles.com",
+      "dr": 40,
+      "pos": {},
+      "note": "Not seen today or on 27 Dec"
+     },
+     {
+      "domain": "pitchbox.com.au",
+      "dr": null,
+      "pos": {
+       "3d architectural rendering melbourne": 6
+      },
+      "note": "Holds #6"
+     },
+     {
+      "domain": "base3d.com.au",
+      "dr": 1.4,
+      "pos": {
+       "3d architectural rendering melbourne": 8
+      },
+      "note": "Holds #8"
+     },
+     {
+      "domain": "konan.com.au",
+      "dr": null,
+      "pos": {
+       "3d architectural rendering melbourne": 5
+      },
+      "note": "Holds #5"
+     },
+     {
+      "domain": "3dwalkabout.com.au",
+      "dr": null,
+      "pos": {},
+      "note": "Not seen today or on 27 Dec"
+     },
+     {
+      "domain": "laurentvisuals.com.au",
+      "dr": null,
+      "pos": {},
+      "note": "Only in the other result set on 29 Dec"
+     },
+     {
+      "domain": "creativeconnect.com.au",
+      "dr": null,
+      "pos": {},
+      "note": "Not seen today or on 27 Dec"
+     },
+     {
+      "domain": "3dspacedesign.com.au",
+      "dr": null,
+      "pos": {},
+      "note": "Only in the other result set on 29 Dec"
+     },
+     {
+      "domain": "3ddesignstudios.com.au",
+      "dr": null,
+      "pos": {},
+      "note": "Only in the other result set on 29 Dec"
+     },
+     {
+      "domain": "cki.com.au",
+      "dr": null,
+      "pos": {},
+      "note": "Only in the other result set on 29 Dec"
+     },
+     {
+      "domain": "megacheap3d.com.au",
+      "dr": null,
+      "pos": {},
+      "note": "Not seen today or on 27 Dec"
+     },
+     {
+      "domain": "supercheap3d.com.au",
+      "dr": null,
+      "pos": {
+       "3d architectural rendering melbourne": 7
+      },
+      "note": "Holds #7"
+     }
+    ]
+   }
+  },
+  "fdx": {
+   "label": "FeelDX — construction project controls",
+   "linkedin": {
+    "window": "28 Nov – 27 Dec 2026",
+    "rows": [
+     {
+      "name": "FeelDX",
+      "slug": "feeldx",
+      "followers": 3145,
+      "new_followers": 5,
+      "new_followers_chg_pct": -28.6,
+      "posts": 9,
+      "posts_chg_pct": -25,
+      "comments": 1,
+      "comments_chg_pct": null,
+      "reactions": 22,
+      "reactions_chg_pct": -48.8,
+      "you": true
+     },
+     {
+      "name": "Laminar Projects",
+      "slug": "laminarprojects",
+      "followers": 105028,
+      "new_followers": 360,
+      "new_followers_chg_pct": 12.5,
+      "posts": 1,
+      "posts_chg_pct": -80,
+      "comments": 0,
+      "comments_chg_pct": -100,
+      "reactions": 60,
+      "reactions_chg_pct": -65.1
+     },
+     {
+      "name": "Solid Support Pty Ltd",
+      "slug": "solidsupportaustralia",
+      "followers": 3534,
+      "new_followers": 12,
+      "new_followers_chg_pct": -74.5,
+      "posts": 2,
+      "posts_chg_pct": -81.8,
+      "comments": 0,
+      "comments_chg_pct": -100,
+      "reactions": 37,
+      "reactions_chg_pct": -81.2
+     },
+     {
+      "name": "Water Infrastructure Services",
+      "slug": "water-infrastructure-services",
+      "followers": 798,
+      "new_followers": 47,
+      "new_followers_chg_pct": 74.1,
+      "posts": 1,
+      "posts_chg_pct": null,
+      "comments": 2,
+      "comments_chg_pct": null,
+      "reactions": 53,
+      "reactions_chg_pct": 5200
+     },
+     {
+      "name": "XL CONSULTING AU",
+      "slug": "xl-consulting-au",
+      "followers": 457,
+      "new_followers": 8,
+      "new_followers_chg_pct": 100,
+      "posts": 1,
+      "posts_chg_pct": null,
+      "comments": 0,
+      "comments_chg_pct": null,
+      "reactions": 5,
+      "reactions_chg_pct": null
+     },
+     {
+      "name": "VISUAL5D GROUP (V5D)",
+      "slug": "visual-5d",
+      "followers": 3639,
+      "new_followers": 3,
+      "new_followers_chg_pct": 50,
+      "posts": 1,
+      "posts_chg_pct": -66.7,
+      "comments": 0,
+      "comments_chg_pct": null,
+      "reactions": 6,
+      "reactions_chg_pct": -72.7
+     },
+     {
+      "name": "Time Planning & Programming",
+      "slug": "timeplanningau",
+      "followers": 644,
+      "new_followers": 2,
+      "new_followers_chg_pct": 100,
+      "posts": 1,
+      "posts_chg_pct": null,
+      "comments": 0,
+      "comments_chg_pct": null,
+      "reactions": 3,
+      "reactions_chg_pct": null
+     },
+     {
+      "name": "DX Living",
+      "slug": "dxliving",
+      "followers": 141,
+      "new_followers": 1,
+      "new_followers_chg_pct": -66.7,
+      "posts": 13,
+      "posts_chg_pct": -23.5,
+      "comments": 1,
+      "comments_chg_pct": null,
+      "reactions": 20,
+      "reactions_chg_pct": -23.1
+     },
+     {
+      "name": "Greenwich Planning",
+      "slug": "greenwich-planning",
+      "followers": 186,
+      "new_followers": 1,
+      "new_followers_chg_pct": 0,
+      "posts": 0,
+      "posts_chg_pct": null,
+      "comments": 0,
+      "comments_chg_pct": null,
+      "reactions": 0,
+      "reactions_chg_pct": null
+     }
+    ]
+   },
+   "note_en": "Hyundai Engineering & Construction (global group, 510,315 followers) removed from the table. DR kept from an earlier scan (not re-read today). Google list skips au.seek.com (jobs site) and revenuebase.ai (directory). Public-post reactions were read from the post buttons on 29 Dec.",
+   "note_vi": "Bỏ Hyundai Engineering & Construction (tập đoàn toàn cầu, 510.315 follower) khỏi bảng. DR giữ số cũ (hôm nay không đọc lại). Google bỏ au.seek.com (trang việc làm) và revenuebase.ai (thư mục). Reactions bài công khai đọc từ nút dưới bài ngày 29/12.",
+   "top_posts": [
+    {
+     "company": "Water Infrastructure Services",
+     "age": "1w",
+     "format": "team milestone",
+     "react": 53,
+     "com": 2,
+     "rep": 0,
+     "text": "A different kind of day out on the water for the WIS team, celebrating another successful year and a significant milestone of 15 years in business. A big thank you to our team",
+     "tactic_vi": "Mốc 15 năm thành lập, cảm ơn đội ngũ.",
+     "tactic_en": "15-year company milestone that thanks the team."
+    },
+    {
+     "company": "Laminar Projects",
+     "age": "1w",
+     "format": "membership news",
+     "react": 42,
+     "com": 0,
+     "rep": 10,
+     "text": "Water companies are being asked to build more, faster, than their supply chain was built for. New delivery partners add capacity, but each arrives with its own way of planning and reporting.",
+     "tactic_vi": "Mở bằng vấn đề của ngành nước.",
+     "tactic_en": "Opened with the water sector’s problem."
+    },
+    {
+     "company": "Laminar Projects",
+     "age": "17h",
+     "format": "document carousel (3 pages)",
+     "react": 12,
+     "com": 0,
+     "rep": 3,
+     "text": "You review your project's programme every week. But your own development plan probably gets one review a year, somewhere between Christmas and New Year.",
+     "tactic_vi": "So sánh việc rà soát tiến độ dự án với kế hoạch phát triển bản thân, đúng dịp nghỉ lễ.",
+     "tactic_en": "Compares weekly programme reviews with a yearly personal development review, timed for the break."
+    }
+   ],
+   "web": {
+    "keywords": [
+     "construction project controls consultants melbourne"
+    ],
+    "sites": [
+     {
+      "domain": "feeldx.com",
+      "dr": 0.7,
+      "pos": {},
+      "note": "Still not on page 1",
+      "you": true
+     },
+     {
+      "domain": "totalpmo.com.au",
+      "dr": 15,
+      "pos": {
+       "construction project controls consultants melbourne": 5
+      },
+      "note": "Holds #5"
+     },
+     {
+      "domain": "connectpm.com.au",
+      "dr": 8,
+      "pos": {
+       "construction project controls consultants melbourne": 1
+      },
+      "note": "Holds #1"
+     },
+     {
+      "domain": "specialisedmg.com.au",
+      "dr": 3.3,
+      "pos": {
+       "construction project controls consultants melbourne": 4
+      },
+      "note": "Was #3 on 27 Dec"
+     },
+     {
+      "domain": "mastt.com",
+      "dr": 54,
+      "pos": {
+       "construction project controls consultants melbourne": 2
+      },
+      "note": "Holds #2"
+     },
+     {
+      "domain": "lewiswoolcott.com",
+      "dr": 35,
+      "pos": {
+       "construction project controls consultants melbourne": 7
+      },
+      "note": "Was #6 on 27 Dec"
+     },
+     {
+      "domain": "touchprojects.com.au",
+      "dr": null,
+      "pos": {
+       "construction project controls consultants melbourne": 3
+      },
+      "note": "Was #7 on 27 Dec"
+     },
+     {
+      "domain": "kubri.com.au",
+      "dr": null,
+      "pos": {},
+      "note": "Not seen today or on 27 Dec"
+     },
+     {
+      "domain": "slattery.com.au",
+      "dr": null,
+      "pos": {},
+      "note": "Not seen today or on 27 Dec"
+     },
+     {
+      "domain": "axiomprojectservices.com.au",
+      "dr": null,
+      "pos": {},
+      "note": "Not seen today or on 27 Dec"
+     },
+     {
+      "domain": "laminarprojects.com",
+      "dr": 20,
+      "pos": {},
+      "note": "LinkedIn leader; not in Google top results"
+     },
+     {
+      "domain": "solidsupport.com.au",
+      "dr": 7,
+      "pos": {},
+      "note": "LinkedIn leader; not in Google top results"
+     },
+     {
+      "domain": "grevilleconsulting.com.au",
+      "dr": null,
+      "pos": {},
+      "note": "Not seen today (was #8 on 27 Dec)"
+     },
+     {
+      "domain": "johnstonpmc.com.au",
+      "dr": null,
+      "pos": {
+       "construction project controls consultants melbourne": 6
+      },
+      "note": "Was #4 on 27 Dec"
+     },
+     {
+      "domain": "spiire.com.au",
+      "dr": null,
+      "pos": {},
+      "note": "Not seen today or on 27 Dec"
+     },
+     {
+      "domain": "compassconsult.co",
+      "dr": null,
+      "pos": {},
+      "note": "Not seen today or on 27 Dec"
+     }
+    ]
+   }
+  }
+ },
+ "analysis": {
+  "by": "Claude (Mac)",
+  "summary": {
+   "verdict_vi": "Ít thay đổi so với 27/12: DXL và FeelDX vẫn chưa lên trang 1, còn Solid Support và Laminar giảm mạnh tương tác dịp lễ.",
+   "verdict_en": "Little change since 27 Dec: DXL and FeelDX are still off page 1, while Solid Support and Laminar lost much of their engagement over the holidays.",
+   "text_vi": "LinkedIn (28/11–27/12): DX Living có 13 bài, 20 reactions (−23,1%), 141 follower (lần trước 142). FeelDX có 9 bài, 22 reactions (−48,8%), lần trước 20. Solid Support còn 37 reactions (lần trước 63), Laminar còn 60 (lần trước 94). Google FDX: Touch Projects từ #7 lên #3, Greville không còn thấy.",
+   "text_en": "LinkedIn (28 Nov–27 Dec): DX Living had 13 posts, 20 reactions (−23.1%) and 141 followers (142 in the previous scan). FeelDX had 9 posts and 22 reactions (−48.8%), up from 20. Solid Support is down to 37 reactions (from 63) and Laminar to 60 (from 94). FDX on Google: Touch Projects rose from #7 to #3 and Greville was not seen.",
+   "actions_vi": [
+    "DXL: đăng một bài tổng kết dự án 2026; 13 bài hiện chỉ được 20 reactions, Urban Angles có 18 từ 2 bài.",
+    "FeelDX: đăng một bài trước 4/1/2027, khi Solid Support còn nghỉ; Laminar vừa đăng bài dạng tài liệu 3 trang và có 12 reactions sau 17 giờ.",
+    "Trang FeelDX: so tiêu đề và nội dung với Total PMO (giữ #5), trang có cụm \"Project Controls Consultant Melbourne\" trong tiêu đề."
+   ],
+   "actions_en": [
+    "DXL: publish one 2026 project round-up; 13 posts have only 20 reactions, while Urban Angles has 18 from 2.",
+    "FeelDX: post before 4 Jan 2027 while Solid Support is closed; Laminar’s new 3-page document post has 12 reactions after 17 hours.",
+    "FeelDX site: compare title and content with Total PMO (holds #5), whose page title includes “Project Controls Consultant Melbourne”."
+   ]
+  },
+  "dxl": {
+   "leaders_vi": [
+    "Google: cả 8 vị trí giữ nguyên so với 27/12, PREMIER3D #1, Studio Jam #2, CleanPix #3, Harp Collective #4.",
+    "Konan #5, Pitchbox #6, Supercheap3D #7, BASE3D #8.",
+    "LinkedIn: Solid Support vẫn dẫn với 37 reactions, +12 follower, nhưng giảm từ 63."
+   ],
+   "leaders_en": [
+    "Google: all 8 positions hold since 27 Dec, with PREMIER3D #1, Studio Jam #2, CleanPix #3 and Harp Collective #4.",
+    "Konan #5, Pitchbox #6, Supercheap3D #7, BASE3D #8.",
+    "LinkedIn: Solid Support still leads with 37 reactions and +12 followers, but is down from 63."
+   ],
+   "tactics_vi": [
+    "Urban Angles: bài tổng kết năm giữ 10 reactions, video câu chuyện dự án giữ 8 reactions và 2 bình luận.",
+    "CleanPix, Harp Collective, Konan và Pitchbox đều đặt cụm \"Rendering Melbourne\" trong tiêu đề trang."
+   ],
+   "tactics_en": [
+    "Urban Angles: its year-end round-up stays at 10 reactions, its project-story video at 8 reactions and 2 comments.",
+    "CleanPix, Harp Collective, Konan and Pitchbox all have “Rendering Melbourne” in the page title."
+   ],
+   "apply_vi": [
+    "Kiểm tra tiêu đề trang dịch vụ DXL có cụm \"3D Architectural Rendering Melbourne\" chưa.",
+    "Làm video ngắn kể câu chuyện một dự án DXL đã hoàn thành, gắn thẻ kiến trúc sư hoặc đơn vị thi công."
+   ],
+   "apply_en": [
+    "Check whether the DXL service page title includes “3D Architectural Rendering Melbourne”.",
+    "Make a short video telling the story of one finished DXL project and tag the architect or builder."
+   ],
+   "opportunities_vi": [
+    "PREMIER3D, Harp Collective, Shadowlab và Studio Jam không có bài LinkedIn nào trong 30 ngày.",
+    "BASE3D (DR 1,4) và Harp (DR 4,1) vẫn ở trang 1: site nhỏ có cửa.",
+    "Urban Angles nghỉ đến 4/1/2027: tuần này ít bài của đối thủ hơn."
+   ],
+   "opportunities_en": [
+    "PREMIER3D, Harp Collective, Shadowlab and Studio Jam have no LinkedIn posts in 30 days.",
+    "BASE3D (DR 1.4) and Harp (DR 4.1) are still on page 1, so small sites can rank.",
+    "Urban Angles is closed until 4 Jan 2027, so there is less competitor content this week."
+   ]
+  },
+  "fdx": {
+   "leaders_vi": [
+    "Google: Connect PM #1, Mastt #2 và Total PMO #5 giữ nguyên; Touch Projects từ #7 lên #3.",
+    "Specialised MG xuống #4, Johnston PM&C #6, Lewis Woolcott #7; Greville không còn thấy (27/12 ở #8).",
+    "LinkedIn: Laminar 105.028 follower, 60 reactions; Water Infrastructure Services 53 reactions, +47 follower."
+   ],
+   "leaders_en": [
+    "Google: Connect PM #1, Mastt #2 and Total PMO #5 hold; Touch Projects rose from #7 to #3.",
+    "Specialised MG is down to #4, Johnston PM&C to #6 and Lewis Woolcott to #7; Greville was not seen (#8 on 27 Dec).",
+    "LinkedIn: Laminar has 105,028 followers and 60 reactions; Water Infrastructure Services has 53 reactions and +47 followers."
+   ],
+   "tactics_vi": [
+    "Water Infrastructure Services: bài mừng 15 năm lên 53 reactions (lần trước 51), 2 bình luận; trang có 798 follower.",
+    "Laminar: bài mới dạng tài liệu 3 trang về kế hoạch phát triển bản thân có 12 reactions, 3 lượt chia sẻ sau 17 giờ.",
+    "Laminar: bài mở bằng vấn đề của ngành nước giữ 42 reactions, 10 lượt chia sẻ."
+   ],
+   "tactics_en": [
+    "Water Infrastructure Services: its 15-year post is up to 53 reactions (from 51) with 2 comments, from a page with 798 followers.",
+    "Laminar: a new 3-page document post on personal development plans has 12 reactions and 3 reposts after 17 hours.",
+    "Laminar: its post opening with a water-sector problem stays at 42 reactions and 10 reposts."
+   ],
+   "apply_vi": [
+    "Thử một bài dạng tài liệu 3 trang, ví dụ danh sách kiểm tra tiến độ trước khi công trường mở lại.",
+    "Đăng bài cảm ơn đội ngũ với ảnh thật và một cột mốc cụ thể của FeelDX."
+   ],
+   "apply_en": [
+    "Try a 3-page document post, such as a programme checklist for before sites reopen.",
+    "Post a team thank-you with real photos and one concrete FeelDX milestone."
+   ],
+   "opportunities_vi": [
+    "Solid Support nghỉ đến 4/1/2027, reactions giảm 81,2% và số bài giảm 81,8%: khoảng trống trên LinkedIn dịp lễ.",
+    "Connect PM (DR 8) ở #1 và Specialised MG (DR 3,3) ở #4: site nhỏ vẫn cạnh tranh được."
+   ],
+   "opportunities_en": [
+    "Solid Support is closed until 4 Jan 2027, with reactions down 81.2% and posts down 81.8%: a holiday gap on LinkedIn.",
+    "Connect PM (DR 8) is #1 and Specialised MG (DR 3.3) is #4: small sites can compete."
+   ]
+  }
+ }
+}
