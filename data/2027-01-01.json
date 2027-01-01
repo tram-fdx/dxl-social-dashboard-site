@@ -586,13 +586,13 @@
   "source": "YouTube Studio (Chrome on Mac)"
  },
  "linkedin": {
-  "source": "carried forward (no API token / CSV)",
-  "stale": true,
+  "source": "LinkedIn admin analytics (Chrome on Mac), read live 2027-01-01",
+  "stale": false,
   "followers": 140,
   "new_followers_28d": 1,
   "impressions": {
-   "v": 699,
-   "change_pct": 4.0
+   "v": 681,
+   "change_pct": -1.2
   },
   "reactions": {
    "v": 23,
@@ -636,7 +636,7 @@
     "yt_subscribers": 8,
     "yt_views_28d": 50,
     "li_followers": 140,
-    "li_impressions": 699,
+    "li_impressions": 681,
     "change_pct_vs_prior_28d": {
      "fb_views": -6.7,
      "fb_viewers": 59.4,
@@ -647,7 +647,7 @@
      "ig_reach": 24.8,
      "ig_interactions": 16.2,
      "ig_profile_views": 30.8,
-     "li_impressions": 4.0,
+     "li_impressions": -1.2,
      "li_reactions": -8.0,
      "li_comments": 0.0,
      "li_reposts": 0.0,
