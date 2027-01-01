@@ -1,13 +1,13 @@
 {
  "derived": true,
- "generated_at": "2026-12-31",
+ "generated_at": "2027-01-01",
  "grain_legend": {
   "day": "The measurement for that exact day. Can be summed over a range.",
   "state": "A state metric at scan time. Average or take the end value, never sum.",
   "window28": "A rolling 28-day window snapshot. Cannot be summed (days overlap) — compare start vs end and draw the trend."
  },
  "kind": "rollup",
- "scanned_count": 109,
+ "scanned_count": 110,
  "scanned_days": [
   "2026-07-23",
   "2026-07-27",
@@ -115,6 +115,7 @@
   "2026-12-29",
   "2026-12-30",
   "2026-12-31",
+  "2027-01-01",
   "days",
   "funnel",
   "series"
@@ -123,8 +124,8 @@
   "fb_followers": {
    "grain": "state",
    "label": "Facebook — followers",
-   "measured": 106,
-   "of_days": 109,
+   "measured": 107,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-23",
@@ -549,14 +550,18 @@
     {
      "d": "2026-12-31",
      "v": 120
+    },
+    {
+     "d": "2027-01-01",
+     "v": 120
     }
    ]
   },
   "fb_interactions_28d": {
    "grain": "window28",
    "label": "Facebook — interactions (28d)",
-   "measured": 106,
-   "of_days": 109,
+   "measured": 107,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-23",
@@ -981,14 +986,18 @@
     {
      "d": "2026-12-31",
      "v": 75
+    },
+    {
+     "d": "2027-01-01",
+     "v": 102
     }
    ]
   },
   "fb_interactions_day": {
    "grain": "day",
    "label": "Facebook — interactions (daily, scan)",
-   "measured": 178,
-   "of_days": 178,
+   "measured": 179,
+   "of_days": 179,
    "points": [
     {
      "d": "2026-07-05",
@@ -1596,19 +1605,19 @@
     },
     {
      "d": "2026-12-03",
-     "v": 2
+     "v": 3
     },
     {
      "d": "2026-12-04",
-     "v": 5
+     "v": 7
     },
     {
      "d": "2026-12-05",
-     "v": 0
+     "v": 1
     },
     {
      "d": "2026-12-06",
-     "v": 4
+     "v": 10
     },
     {
      "d": "2026-12-07",
@@ -1616,47 +1625,47 @@
     },
     {
      "d": "2026-12-08",
-     "v": 6
+     "v": 19
     },
     {
      "d": "2026-12-09",
-     "v": 3
-    },
-    {
-     "d": "2026-12-10",
-     "v": 3
-    },
-    {
-     "d": "2026-12-11",
-     "v": 3
-    },
-    {
-     "d": "2026-12-12",
-     "v": 3
-    },
-    {
-     "d": "2026-12-13",
-     "v": 0
-    },
-    {
-     "d": "2026-12-14",
      "v": 5
     },
     {
-     "d": "2026-12-15",
+     "d": "2026-12-10",
      "v": 4
+    },
+    {
+     "d": "2026-12-11",
+     "v": 6
+    },
+    {
+     "d": "2026-12-12",
+     "v": 4
+    },
+    {
+     "d": "2026-12-13",
+     "v": 1
+    },
+    {
+     "d": "2026-12-14",
+     "v": 8
+    },
+    {
+     "d": "2026-12-15",
+     "v": 7
     },
     {
      "d": "2026-12-16",
-     "v": 4
+     "v": 6
     },
     {
      "d": "2026-12-17",
-     "v": 2
+     "v": 4
     },
     {
      "d": "2026-12-18",
-     "v": 0
+     "v": 1
     },
     {
      "d": "2026-12-19",
@@ -1672,7 +1681,7 @@
     },
     {
      "d": "2026-12-22",
-     "v": 5
+     "v": 8
     },
     {
      "d": "2026-12-23",
@@ -1701,6 +1710,10 @@
     {
      "d": "2026-12-29",
      "v": 0
+    },
+    {
+     "d": "2026-12-30",
+     "v": 0
     }
    ],
    "restated_note": "Each day keeps its latest reading; Meta restates numbers later."
@@ -1708,8 +1721,8 @@
   "fb_video3s_day": {
    "grain": "day",
    "label": "Facebook — 3-second views (daily, scan)",
-   "measured": 178,
-   "of_days": 178,
+   "measured": 179,
+   "of_days": 179,
    "points": [
     {
      "d": "2026-07-05",
@@ -2422,6 +2435,10 @@
     {
      "d": "2026-12-29",
      "v": 0
+    },
+    {
+     "d": "2026-12-30",
+     "v": 0
     }
    ],
    "restated_note": "Each day keeps its latest reading; Meta restates numbers later."
@@ -2429,8 +2446,8 @@
   "fb_views_28d": {
    "grain": "window28",
    "label": "Facebook — views (28d)",
-   "measured": 106,
-   "of_days": 109,
+   "measured": 107,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-23",
@@ -2855,14 +2872,18 @@
     {
      "d": "2026-12-31",
      "v": 2742
+    },
+    {
+     "d": "2027-01-01",
+     "v": 2339
     }
    ]
   },
   "fb_views_day": {
    "grain": "day",
    "label": "Facebook — views (daily, scan)",
-   "measured": 178,
-   "of_days": 178,
+   "measured": 179,
+   "of_days": 179,
    "points": [
     {
      "d": "2026-07-05",
@@ -3575,6 +3596,10 @@
     {
      "d": "2026-12-29",
      "v": 18
+    },
+    {
+     "d": "2026-12-30",
+     "v": 24
     }
    ],
    "restated_note": "Each day keeps its latest reading; Meta restates numbers later."
@@ -3582,8 +3607,8 @@
   "fb_visits_28d": {
    "grain": "window28",
    "label": "Facebook — Page visits (28d)",
-   "measured": 106,
-   "of_days": 109,
+   "measured": 107,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-23",
@@ -4008,14 +4033,18 @@
     {
      "d": "2026-12-31",
      "v": 194
+    },
+    {
+     "d": "2027-01-01",
+     "v": 162
     }
    ]
   },
   "fb_visits_day": {
    "grain": "day",
    "label": "Facebook — Page visits (daily, scan)",
-   "measured": 178,
-   "of_days": 178,
+   "measured": 179,
+   "of_days": 179,
    "points": [
     {
      "d": "2026-07-05",
@@ -4728,6 +4757,10 @@
     {
      "d": "2026-12-29",
      "v": 0
+    },
+    {
+     "d": "2026-12-30",
+     "v": 3
     }
    ],
    "restated_note": "Each day keeps its latest reading; Meta restates numbers later."
@@ -4735,8 +4768,8 @@
   "ig_followers": {
    "grain": "state",
    "label": "Instagram — followers",
-   "measured": 106,
-   "of_days": 109,
+   "measured": 107,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-23",
@@ -5161,14 +5194,18 @@
     {
      "d": "2026-12-31",
      "v": 61
+    },
+    {
+     "d": "2027-01-01",
+     "v": 61
     }
    ]
   },
   "ig_interactions_28d": {
    "grain": "window28",
    "label": "Instagram — interactions (28d)",
-   "measured": 106,
-   "of_days": 109,
+   "measured": 107,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-23",
@@ -5593,14 +5630,18 @@
     {
      "d": "2026-12-31",
      "v": 60
+    },
+    {
+     "d": "2027-01-01",
+     "v": 43
     }
    ]
   },
   "ig_interactions_day": {
    "grain": "day",
    "label": "Instagram — interactions (daily)",
-   "measured": 178,
-   "of_days": 178,
+   "measured": 179,
+   "of_days": 179,
    "points": [
     {
      "d": "2026-07-05",
@@ -6212,7 +6253,7 @@
     },
     {
      "d": "2026-12-04",
-     "v": 9
+     "v": 7
     },
     {
      "d": "2026-12-05",
@@ -6224,7 +6265,7 @@
     },
     {
      "d": "2026-12-07",
-     "v": 4
+     "v": 3
     },
     {
      "d": "2026-12-08",
@@ -6236,11 +6277,11 @@
     },
     {
      "d": "2026-12-10",
-     "v": 4
+     "v": 3
     },
     {
      "d": "2026-12-11",
-     "v": 13
+     "v": 11
     },
     {
      "d": "2026-12-12",
@@ -6313,6 +6354,10 @@
     {
      "d": "2026-12-29",
      "v": 0
+    },
+    {
+     "d": "2026-12-30",
+     "v": 0
     }
    ],
    "restated_note": "Each day keeps its latest reading; Meta restates numbers later."
@@ -6320,8 +6365,8 @@
   "ig_profile_views_28d": {
    "grain": "window28",
    "label": "Instagram — profile views (28d)",
-   "measured": 22,
-   "of_days": 109,
+   "measured": 23,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-11-15",
@@ -6410,14 +6455,18 @@
     {
      "d": "2026-12-07",
      "v": 16
+    },
+    {
+     "d": "2027-01-01",
+     "v": 17
     }
    ]
   },
   "ig_reach_28d": {
    "grain": "window28",
    "label": "Instagram — reach (28d)",
-   "measured": 106,
-   "of_days": 109,
+   "measured": 107,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-23",
@@ -6842,14 +6891,18 @@
     {
      "d": "2026-12-31",
      "v": 546
+    },
+    {
+     "d": "2027-01-01",
+     "v": 412
     }
    ]
   },
   "ig_reach_day": {
    "grain": "day",
    "label": "Instagram — reach (daily, scan)",
-   "measured": 178,
-   "of_days": 178,
+   "measured": 179,
+   "of_days": 179,
    "points": [
     {
      "d": "2026-07-05",
@@ -7562,6 +7615,10 @@
     {
      "d": "2026-12-29",
      "v": 0
+    },
+    {
+     "d": "2026-12-30",
+     "v": 0
     }
    ],
    "restated_note": "Each day keeps its latest reading; Meta restates numbers later."
@@ -7569,8 +7626,8 @@
   "ig_views_28d": {
    "grain": "window28",
    "label": "Instagram — views (28d)",
-   "measured": 106,
-   "of_days": 109,
+   "measured": 107,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-23",
@@ -7995,14 +8052,18 @@
     {
      "d": "2026-12-31",
      "v": 1478
+    },
+    {
+     "d": "2027-01-01",
+     "v": 815
     }
    ]
   },
   "ig_views_day": {
    "grain": "day",
    "label": "Instagram — views (daily)",
-   "measured": 178,
-   "of_days": 178,
+   "measured": 179,
+   "of_days": 179,
    "points": [
     {
      "d": "2026-07-05",
@@ -8610,67 +8671,67 @@
     },
     {
      "d": "2026-12-03",
-     "v": 86
+     "v": 11
     },
     {
      "d": "2026-12-04",
-     "v": 191
+     "v": 182
     },
     {
      "d": "2026-12-05",
-     "v": 28
+     "v": 16
     },
     {
      "d": "2026-12-06",
-     "v": 46
+     "v": 3
     },
     {
      "d": "2026-12-07",
-     "v": 38
+     "v": 25
     },
     {
      "d": "2026-12-08",
-     "v": 131
+     "v": 113
     },
     {
      "d": "2026-12-09",
-     "v": 33
+     "v": 13
     },
     {
      "d": "2026-12-10",
-     "v": 43
+     "v": 35
     },
     {
      "d": "2026-12-11",
-     "v": 153
+     "v": 148
     },
     {
      "d": "2026-12-12",
-     "v": 81
+     "v": 73
     },
     {
      "d": "2026-12-13",
-     "v": 22
+     "v": 7
     },
     {
      "d": "2026-12-14",
-     "v": 38
+     "v": 22
     },
     {
      "d": "2026-12-15",
-     "v": 32
+     "v": 19
     },
     {
      "d": "2026-12-16",
-     "v": 49
+     "v": 47
     },
     {
      "d": "2026-12-17",
-     "v": 46
+     "v": 41
     },
     {
      "d": "2026-12-18",
-     "v": 11
+     "v": 3
     },
     {
      "d": "2026-12-19",
@@ -8678,19 +8739,19 @@
     },
     {
      "d": "2026-12-20",
-     "v": 4
+     "v": 2
     },
     {
      "d": "2026-12-21",
-     "v": 9
+     "v": 1
     },
     {
      "d": "2026-12-22",
-     "v": 34
+     "v": 31
     },
     {
      "d": "2026-12-23",
-     "v": 13
+     "v": 9
     },
     {
      "d": "2026-12-24",
@@ -8698,7 +8759,7 @@
     },
     {
      "d": "2026-12-25",
-     "v": 5
+     "v": 4
     },
     {
      "d": "2026-12-26",
@@ -8715,6 +8776,10 @@
     {
      "d": "2026-12-29",
      "v": 0
+    },
+    {
+     "d": "2026-12-30",
+     "v": 0
     }
    ],
    "restated_note": "Each day keeps its latest reading; Meta restates numbers later."
@@ -8722,8 +8787,8 @@
   "li_followers": {
    "grain": "state",
    "label": "LinkedIn — followers",
-   "measured": 98,
-   "of_days": 109,
+   "measured": 99,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-23",
@@ -9116,14 +9181,18 @@
     {
      "d": "2026-12-31",
      "v": 140
+    },
+    {
+     "d": "2027-01-01",
+     "v": 140
     }
    ]
   },
   "li_impressions_28d": {
    "grain": "window28",
    "label": "LinkedIn — impressions (28d)",
-   "measured": 98,
-   "of_days": 109,
+   "measured": 99,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-23",
@@ -9516,14 +9585,18 @@
     {
      "d": "2026-12-31",
      "v": 699
+    },
+    {
+     "d": "2027-01-01",
+     "v": 699
     }
    ]
   },
   "li_page_views_28d": {
    "grain": "window28",
    "label": "LinkedIn — page views (28d)",
-   "measured": 98,
-   "of_days": 109,
+   "measured": 99,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-23",
@@ -9916,14 +9989,18 @@
     {
      "d": "2026-12-31",
      "v": 60
+    },
+    {
+     "d": "2027-01-01",
+     "v": 60
     }
    ]
   },
   "li_reactions_28d": {
    "grain": "window28",
    "label": "LinkedIn — reactions (28d)",
-   "measured": 98,
-   "of_days": 109,
+   "measured": 99,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-23",
@@ -10316,14 +10393,18 @@
     {
      "d": "2026-12-31",
      "v": 23
+    },
+    {
+     "d": "2027-01-01",
+     "v": 23
     }
    ]
   },
   "li_unique_visitors_28d": {
    "grain": "window28",
    "label": "LinkedIn — unique visitors (28d)",
-   "measured": 98,
-   "of_days": 109,
+   "measured": 99,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-23",
@@ -10716,14 +10797,18 @@
     {
      "d": "2026-12-31",
      "v": 18
+    },
+    {
+     "d": "2027-01-01",
+     "v": 18
     }
    ]
   },
   "yt_subscribers": {
    "grain": "state",
    "label": "YouTube — subscribers",
-   "measured": 105,
-   "of_days": 109,
+   "measured": 106,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-23",
@@ -11144,14 +11229,18 @@
     {
      "d": "2026-12-31",
      "v": 8
+    },
+    {
+     "d": "2027-01-01",
+     "v": 8
     }
    ]
   },
   "yt_views_28d": {
    "grain": "window28",
    "label": "YouTube — views (28d)",
-   "measured": 105,
-   "of_days": 109,
+   "measured": 106,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-23",
@@ -11572,14 +11661,18 @@
     {
      "d": "2026-12-31",
      "v": 50
+    },
+    {
+     "d": "2027-01-01",
+     "v": 50
     }
    ]
   },
   "yt_watch_hours_28d": {
    "grain": "window28",
    "label": "YouTube — watch hours (28d)",
-   "measured": 105,
-   "of_days": 109,
+   "measured": 106,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-23",
@@ -11999,6 +12092,10 @@
     },
     {
      "d": "2026-12-31",
+     "v": 0.2
+    },
+    {
+     "d": "2027-01-01",
      "v": 0.2
     }
    ]
