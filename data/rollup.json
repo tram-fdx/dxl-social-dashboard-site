@@ -1,6 +1,6 @@
 {
  "derived": true,
- "generated_at": "2027-01-02",
+ "generated_at": "2027-01-03",
  "grain_legend": {
   "day": "The measurement for that exact day. Can be summed over a range.",
   "state": "A state metric at scan time. Average or take the end value, never sum.",
@@ -9661,7 +9661,7 @@
     },
     {
      "d": "2027-01-02",
-     "v": 681
+     "v": 638
     }
    ]
   },
@@ -10069,7 +10069,7 @@
     },
     {
      "d": "2027-01-02",
-     "v": 60
+     "v": 59
     }
    ]
   },
@@ -10477,7 +10477,7 @@
     },
     {
      "d": "2027-01-02",
-     "v": 23
+     "v": 21
     }
    ]
   },
@@ -10885,7 +10885,7 @@
     },
     {
      "d": "2027-01-02",
-     "v": 18
+     "v": 17
     }
    ]
   },
@@ -11757,7 +11757,7 @@
     },
     {
      "d": "2027-01-02",
-     "v": 50
+     "v": 47
     }
    ]
   },

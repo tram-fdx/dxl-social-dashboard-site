@@ -8,8 +8,8 @@
  },
  "windows": {
   "meta": "2026-12-04 → 2026-12-31",
-  "youtube": "2026-12-04 → 2026-12-31",
-  "linkedin": "2026-12-04 → 2026-12-31"
+  "youtube": "2026-12-05 → 2027-01-01",
+  "linkedin": "2026-12-02 → 2026-12-31"
  },
  "facebook": {
   "followers": 120,
@@ -563,7 +563,7 @@
   "subscribers_net_28d": 0,
   "videos": null,
   "views_28d": {
-   "v": 50,
+   "v": 47,
    "change_pct": null
   },
   "watch_time_hours": 0.2,
@@ -572,54 +572,70 @@
   "top_videos": [
    {
     "t": "Willoworks calls this wall a masterpiece.",
-    "views": 21
+    "views": 21,
+    "minutes": null
    },
    {
     "t": "This backyard has a roof, and it opens across 11 metres",
-    "views": 6
+    "views": 6,
+    "minutes": null
    },
    {
     "t": "A rock boulder will hold up this kitchen island.",
-    "views": 4
+    "views": 5,
+    "minutes": null
    }
   ],
   "source": "YouTube Studio (Chrome on Mac)"
  },
  "linkedin": {
-  "source": "carried forward (no API token / CSV)",
-  "stale": true,
+  "source": "LinkedIn Page analytics (Chrome on Mac)",
+  "stale": false,
   "followers": 140,
   "new_followers_28d": 1,
   "impressions": {
-   "v": 681,
-   "change_pct": -1.2
+   "v": 638,
+   "change_pct": -11.4
   },
   "reactions": {
-   "v": 23,
-   "change_pct": -8.0
+   "v": 21,
+   "change_pct": -22.2
   },
   "comments": {
    "v": 2,
-   "change_pct": 0.0
+   "change_pct": 0
   },
   "reposts": {
    "v": 0,
-   "change_pct": 0.0
+   "change_pct": 0
   },
   "page_views": {
-   "v": 60,
-   "change_pct": 215.8
+   "v": 59,
+   "change_pct": 195
   },
   "unique_visitors": {
-   "v": 18,
-   "change_pct": 125.0
+   "v": 17,
+   "change_pct": 88.9
   }
  },
  "errors": [],
  "commentary": {
-  "vi": "fb_followers 120 → 120; fb_views 2339 → 2225; fb_interactions 102 → 102; fb_visits 162 → 158; ig_followers 61 → 61; ig_views 815 → 817; ig_reach 412 → 412; ig_interactions 43 → 45.",
-  "en": "fb_followers 120 → 120; fb_views 2339 → 2225; fb_interactions 102 → 102; fb_visits 162 → 158; ig_followers 61 → 61; ig_views 815 → 817; ig_reach 412 → 412; ig_interactions 43 → 45.",
-  "by": "template"
+  "vi": "Instagram tăng so với 28 ngày trước: lượt xem +28,7%, reach +43,6%, tương tác +32,4%. Facebook có lượt xem giảm 10% xuống 2.225, lượt ghé trang −25,8%, nhưng tương tác +9,7%. LinkedIn giảm: hiển thị −11,4% còn 638, reactions −22,2%. Nên đưa dạng nội dung đang chạy tốt trên Instagram sang LinkedIn.",
+  "en": "Instagram is up on the prior 28 days: views +28.7%, reach +43.6%, interactions +32.4%. Facebook views fell 10% to 2,225 and visits fell 25.8%, though interactions rose 9.7%. LinkedIn is down: impressions −11.4% to 638 and reactions −22.2%. Adapt the content working on Instagram for LinkedIn.",
+  "by": "Claude (Mac)",
+  "rating": "ok",
+  "verdict_vi": "Hiệu quả trái chiều: Instagram tốt lên, LinkedIn yếu đi, follower đứng yên.",
+  "verdict_en": "Mixed results: Instagram improved, LinkedIn weakened and followers did not move.",
+  "actions_vi": [
+   "Chọn bài Instagram có tương tác cao nhất, viết lại cho LinkedIn.",
+   "Thêm lời kêu gọi ghé trang trong bài Facebook, vì lượt ghé trang giảm 25,8%.",
+   "Tận dụng lượt xem trang LinkedIn tăng 195%: ghim một bài dự án tốt lên đầu trang."
+  ],
+  "actions_en": [
+   "Take the Instagram post with the most interactions and rewrite it for LinkedIn.",
+   "Add a prompt to visit the page in Facebook posts, as visits fell 25.8%.",
+   "Use the 195% rise in LinkedIn page views: pin one strong project post to the top of the page."
+  ]
  },
  "commentary_input": {
   "report": "Social media",
@@ -634,9 +650,9 @@
     "ig_reach": 412,
     "ig_interactions": 45,
     "yt_subscribers": 8,
-    "yt_views_28d": 50,
+    "yt_views_28d": 47,
     "li_followers": 140,
-    "li_impressions": 681,
+    "li_impressions": 638,
     "change_pct_vs_prior_28d": {
      "fb_views": -10.0,
      "fb_viewers": 55.5,
@@ -647,12 +663,12 @@
      "ig_reach": 43.6,
      "ig_interactions": 32.4,
      "ig_profile_views": 33.3,
-     "li_impressions": -1.2,
-     "li_reactions": -8.0,
-     "li_comments": 0.0,
-     "li_reposts": 0.0,
-     "li_page_views": 215.8,
-     "li_unique_visitors": 125.0
+     "li_impressions": -11.4,
+     "li_reactions": -22.2,
+     "li_comments": 0,
+     "li_reposts": 0,
+     "li_page_views": 195,
+     "li_unique_visitors": 88.9
     }
    },
    "previous": {
@@ -691,7 +707,7 @@
   }
  },
  "notes": {
-  "vi": "fb_followers 120 → 120; fb_views 2339 → 2225; fb_interactions 102 → 102; fb_visits 162 → 158; ig_followers 61 → 61; ig_views 815 → 817; ig_reach 412 → 412; ig_interactions 43 → 45.",
-  "en": "fb_followers 120 → 120; fb_views 2339 → 2225; fb_interactions 102 → 102; fb_visits 162 → 158; ig_followers 61 → 61; ig_views 815 → 817; ig_reach 412 → 412; ig_interactions 43 → 45."
+  "vi": "Instagram tăng so với 28 ngày trước: lượt xem +28,7%, reach +43,6%, tương tác +32,4%. Facebook có lượt xem giảm 10% xuống 2.225, lượt ghé trang −25,8%, nhưng tương tác +9,7%. LinkedIn giảm: hiển thị −11,4% còn 638, reactions −22,2%. Nên đưa dạng nội dung đang chạy tốt trên Instagram sang LinkedIn.",
+  "en": "Instagram is up on the prior 28 days: views +28.7%, reach +43.6%, interactions +32.4%. Facebook views fell 10% to 2,225 and visits fell 25.8%, though interactions rose 9.7%. LinkedIn is down: impressions −11.4% to 638 and reactions −22.2%. Adapt the content working on Instagram for LinkedIn."
  }
 }
