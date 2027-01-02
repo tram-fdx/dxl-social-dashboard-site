@@ -1,0 +1,697 @@
+{
+ "date": "2027-01-02",
+ "site": "DX Living — social (Facebook / Instagram / YouTube / LinkedIn)",
+ "provenance": "Automated: Meta Graph API, YouTube Studio via Chrome on Mac, LinkedIn API or manual CSV (GitHub Actions, pipeline v1).",
+ "window": {
+  "vi": "28 ngày qua: 4/12 – 31/12/2026",
+  "en": "Last 28 days: 4 Dec – 31 Dec 2026"
+ },
+ "windows": {
+  "meta": "2026-12-04 → 2026-12-31",
+  "youtube": "2026-12-04 → 2026-12-31",
+  "linkedin": "2026-12-04 → 2026-12-31"
+ },
+ "facebook": {
+  "followers": 120,
+  "page_likes": 120,
+  "views": {
+   "v": 2225,
+   "change_pct": -10.0
+  },
+  "viewers": {
+   "v": 678,
+   "change_pct": 55.5
+  },
+  "visits": {
+   "v": 158,
+   "change_pct": -25.8
+  },
+  "interactions": {
+   "v": 102,
+   "change_pct": 9.7
+  },
+  "video_3s": {
+   "v": 349,
+   "change_pct": 20.3
+  },
+  "follows": 1,
+  "unfollows": 0,
+  "net_new_followers": {
+   "v": 1,
+   "change_pct": null
+  },
+  "daily_dates": [
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06",
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-14",
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18",
+   "2026-12-19",
+   "2026-12-20",
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-25",
+   "2026-12-26",
+   "2026-12-27",
+   "2026-12-28",
+   "2026-12-29",
+   "2026-12-30",
+   "2026-12-31"
+  ],
+  "daily": {
+   "views": [
+    136,
+    45,
+    189,
+    55,
+    203,
+    130,
+    104,
+    99,
+    63,
+    79,
+    249,
+    109,
+    84,
+    123,
+    81,
+    30,
+    21,
+    57,
+    87,
+    66,
+    21,
+    40,
+    24,
+    13,
+    19,
+    18,
+    24,
+    56
+   ],
+   "visits": [
+    0,
+    0,
+    23,
+    2,
+    21,
+    15,
+    21,
+    0,
+    0,
+    28,
+    18,
+    13,
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    3,
+    3
+   ],
+   "interactions": [
+    7,
+    1,
+    10,
+    2,
+    19,
+    5,
+    4,
+    6,
+    4,
+    1,
+    8,
+    7,
+    6,
+    4,
+    1,
+    0,
+    0,
+    0,
+    8,
+    5,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3
+   ],
+   "video_3s": [
+    36,
+    6,
+    16,
+    11,
+    43,
+    34,
+    13,
+    33,
+    9,
+    14,
+    45,
+    8,
+    5,
+    30,
+    0,
+    1,
+    4,
+    4,
+    13,
+    10,
+    2,
+    4,
+    1,
+    0,
+    2,
+    0,
+    0,
+    5
+   ]
+  },
+  "top_posts_metric": "views",
+  "top_posts": [
+   {
+    "d": "2026-12-08 07:28",
+    "t": "This backyard has a roof, and it opens across 11 metres.\n\nThe east elevation is where this home turns outward. An 11-metre opening roof and ",
+    "url": "https://www.facebook.com/reel/2072809196755876/",
+    "reach": 183,
+    "react": 5,
+    "com": 0,
+    "sh": 1
+   },
+   {
+    "d": "2026-12-14 08:02",
+    "t": "Every skylight in this house hides a secret.\n\nUpstairs, the first floor brings together a living area, office, bedroom and two bathrooms. Ev",
+    "url": "https://www.facebook.com/reel/2650571958723403/",
+    "reach": 154,
+    "react": 1,
+    "com": 0,
+    "sh": 1
+   },
+   {
+    "d": "2026-12-11 09:01",
+    "t": "Willoworks calls this wall a masterpiece.\n\nPast the walk-in pantry, Project 251 reveals its signature move: a contoured rock feature wall ro",
+    "url": "https://www.facebook.com/reel/2110802082931954/",
+    "reach": 150,
+    "react": 3,
+    "com": 1,
+    "sh": 2
+   },
+   {
+    "d": "2026-12-04 09:47",
+    "t": "The scaffold is down at 251, and the facade finally stands in daylight.\n\nAfter months of framing, linings and careful sequencing at 251 Stat",
+    "url": "https://www.facebook.com/reel/3569282799901032/",
+    "reach": 120,
+    "react": 4,
+    "com": 0,
+    "sh": 0
+   },
+   {
+    "d": "2026-12-10 03:20",
+    "t": "A rock boulder will hold up this kitchen island.\n\nThrough the level-one entry, the living space opens around an inbuilt fireplace and custom",
+    "url": "https://www.facebook.com/reel/2361354474631619/",
+    "reach": 93,
+    "react": 4,
+    "com": 0,
+    "sh": 0
+   },
+   {
+    "d": "2026-12-17 08:00",
+    "t": "Where will the AC condensers go?\n\nCondensers, meter boxes and hot water units all need space outside. Their positions affect more than the s",
+    "url": "https://www.facebook.com/reel/1201663992583859/",
+    "reach": 65,
+    "react": 1,
+    "com": 0,
+    "sh": 0
+   },
+   {
+    "d": "2026-12-16 01:00",
+    "t": "Where will the house's shadow fall on the pool at 3pm?\n\nA pool's position on the site plan says little about its sun. The building's height ",
+    "url": "https://www.facebook.com/122172046520990680/posts/122175570134990680",
+    "reach": 60,
+    "react": 2,
+    "com": 0,
+    "sh": 0
+   },
+   {
+    "d": "2026-12-16 08:00",
+    "t": "Eight kitchen decisions need to be coordinated before rough-in.\n\nAppliance models, sink and tap positions, island power, rangehood ducting, ",
+    "url": "https://www.facebook.com/122172046520990680/posts/122175594992990680",
+    "reach": 43,
+    "react": 0,
+    "com": 0,
+    "sh": 0
+   },
+   {
+    "d": "2026-12-18 01:00",
+    "t": "3D visualisation matters just as much for a single room as it does for an entire home.\n\nEven a bathroom or kitchen renovation involves decis",
+    "url": "https://www.facebook.com/122172046520990680/posts/122175765128990680",
+    "reach": 41,
+    "react": 1,
+    "com": 0,
+    "sh": 0
+   },
+   {
+    "d": "2026-12-22 09:15",
+    "t": "Thank you to every family and client who let us be part of their home this year. You came to us with sketches, saved photos and big hopes, a",
+    "url": "https://www.facebook.com/reel/1189983110248308/",
+    "reach": 39,
+    "react": 5,
+    "com": 0,
+    "sh": 0
+   }
+  ]
+ },
+ "instagram": {
+  "followers": 61,
+  "following": 40,
+  "posts_total": 184,
+  "views": {
+   "v": 817,
+   "change_pct": 28.7
+  },
+  "reach": {
+   "v": 412,
+   "change_pct": 43.6
+  },
+  "interactions": {
+   "v": 45,
+   "change_pct": 32.4
+  },
+  "profile_views": {
+   "v": 16,
+   "change_pct": 33.3
+  },
+  "views_from_followers_pct": 43.0,
+  "views_from_non_followers_pct": 57.0,
+  "reach_from_followers_pct": 5.7,
+  "reach_from_non_followers_pct": 94.3,
+  "reach_from_followers": 24,
+  "reach_from_non_followers": 397,
+  "daily": {
+   "reach": [
+    148,
+    10,
+    3,
+    20,
+    98,
+    9,
+    28,
+    101,
+    61,
+    4,
+    14,
+    8,
+    8,
+    20,
+    3,
+    1,
+    1,
+    1,
+    21,
+    6,
+    3,
+    4,
+    0,
+    2,
+    1,
+    0,
+    0,
+    5
+   ],
+   "views": [
+    182,
+    16,
+    3,
+    25,
+    113,
+    13,
+    35,
+    148,
+    73,
+    7,
+    22,
+    19,
+    47,
+    41,
+    3,
+    1,
+    2,
+    1,
+    31,
+    9,
+    5,
+    4,
+    0,
+    3,
+    1,
+    0,
+    0,
+    13
+   ],
+   "interactions": [
+    7,
+    1,
+    0,
+    3,
+    2,
+    2,
+    3,
+    11,
+    0,
+    1,
+    2,
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    3,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  "daily_dates": [
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06",
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-14",
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18",
+   "2026-12-19",
+   "2026-12-20",
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-25",
+   "2026-12-26",
+   "2026-12-27",
+   "2026-12-28",
+   "2026-12-29",
+   "2026-12-30",
+   "2026-12-31"
+  ],
+  "top_posts_metric": "reach",
+  "top_posts": [
+   {
+    "d": "2026-12-04 09:48",
+    "t": "The scaffold is down at 251, and the facade finally stands in daylight.\n\nAfter months of framing, linings and careful sequencing at 251 Stat",
+    "url": "https://www.instagram.com/reel/DghajvMTCy6/",
+    "type": "VIDEO",
+    "reach": 160,
+    "views": 190,
+    "react": 4,
+    "com": 0,
+    "sh": 1,
+    "saved": 0
+   },
+   {
+    "d": "2026-12-11 09:02",
+    "t": "Willoworks calls this wall a masterpiece.\n\nPast the walk-in pantry, Project 251 reveals its signature move: a contoured rock feature wall ro",
+    "url": "https://www.instagram.com/reel/DgzW6FjzYAW/",
+    "type": "VIDEO",
+    "reach": 158,
+    "views": 212,
+    "react": 8,
+    "com": 0,
+    "sh": 2,
+    "saved": 0
+   },
+   {
+    "d": "2026-12-08 07:29",
+    "t": "This backyard has a roof, and it opens across 11 metres.\n\nThe east elevation is where this home turns outward. An 11-metre opening roof and ",
+    "url": "https://www.instagram.com/reel/Dgrd43fxzJ0/",
+    "type": "VIDEO",
+    "reach": 116,
+    "views": 137,
+    "react": 4,
+    "com": 0,
+    "sh": 1,
+    "saved": 0
+   },
+   {
+    "d": "2026-12-10 03:21",
+    "t": "A rock boulder will hold up this kitchen island.\n\nThrough the level-one entry, the living space opens around an inbuilt fireplace and custom",
+    "url": "https://www.instagram.com/reel/DgwLFAcstsA/",
+    "type": "VIDEO",
+    "reach": 42,
+    "views": 54,
+    "react": 5,
+    "com": 0,
+    "sh": 0,
+    "saved": 0
+   },
+   {
+    "d": "2026-12-17 08:00",
+    "t": "Where will the AC condensers go?\n\nCondensers, meter boxes and hot water units all need space outside. Their positions affect more than the s",
+    "url": "https://www.instagram.com/reel/DhCsx-clO9F/",
+    "type": "VIDEO",
+    "reach": 19,
+    "views": 23,
+    "react": 2,
+    "com": 0,
+    "sh": 0,
+    "saved": 0
+   },
+   {
+    "d": "2026-12-14 08:03",
+    "t": "Every skylight in this house hides a secret.\n\nUpstairs, the first floor brings together a living area, office, bedroom and two bathrooms. Ev",
+    "url": "https://www.instagram.com/reel/Dg6-jVTzRQa/",
+    "type": "VIDEO",
+    "reach": 14,
+    "views": 24,
+    "react": 2,
+    "com": 0,
+    "sh": 0,
+    "saved": 0
+   },
+   {
+    "d": "2026-12-22 09:15",
+    "t": "Thank you to every family and client who let us be part of their home this year. You came to us with sketches, saved photos and big hopes, a",
+    "url": "https://www.instagram.com/reel/DhPtSqTm7mw/",
+    "type": "VIDEO",
+    "reach": 12,
+    "views": 18,
+    "react": 3,
+    "com": 0,
+    "sh": 0,
+    "saved": 0
+   },
+   {
+    "d": "2026-12-24 02:00",
+    "t": "Merry Christmas from all of us at DX Living.\n\nWherever you're spending today, by the pool, around a long table or somewhere quiet in the sha",
+    "url": "https://www.instagram.com/reel/DhUFJgiE_Qa/",
+    "type": "VIDEO",
+    "reach": 11,
+    "views": 15,
+    "react": 2,
+    "com": 0,
+    "sh": 0,
+    "saved": 0
+   },
+   {
+    "d": "2026-12-17 01:00",
+    "t": "A skylight starts as a roof decision.\n\nIn the room, a skylight brings natural light into the space. In the roof, its opening needs to be coo",
+    "url": "https://www.instagram.com/p/DhB8rA4Hp8z/",
+    "type": "IMAGE",
+    "reach": 9,
+    "views": 22,
+    "react": 0,
+    "com": 0,
+    "sh": 0,
+    "saved": 0
+   },
+   {
+    "d": "2027-01-01 01:00",
+    "t": "Happy New Year from DX Living.\n\nA fresh year, a fresh page and plenty of plans waiting to take shape.\n\nWe wish you a 2027 full of good healt",
+    "url": "https://www.instagram.com/reel/DhokpchAvNx/",
+    "type": "VIDEO",
+    "reach": 8,
+    "views": 17,
+    "react": 2,
+    "com": 0,
+    "sh": 0,
+    "saved": 0
+   }
+  ]
+ },
+ "youtube": {
+  "subscribers": 8,
+  "subscribers_net_28d": 0,
+  "videos": null,
+  "views_28d": {
+   "v": 50,
+   "change_pct": null
+  },
+  "watch_time_hours": 0.2,
+  "shorts_views": null,
+  "long_form_views": null,
+  "top_videos": [
+   {
+    "t": "Willoworks calls this wall a masterpiece.",
+    "views": 21
+   },
+   {
+    "t": "This backyard has a roof, and it opens across 11 metres",
+    "views": 6
+   },
+   {
+    "t": "A rock boulder will hold up this kitchen island.",
+    "views": 4
+   }
+  ],
+  "source": "YouTube Studio (Chrome on Mac)"
+ },
+ "linkedin": {
+  "source": "carried forward (no API token / CSV)",
+  "stale": true,
+  "followers": 140,
+  "new_followers_28d": 1,
+  "impressions": {
+   "v": 681,
+   "change_pct": -1.2
+  },
+  "reactions": {
+   "v": 23,
+   "change_pct": -8.0
+  },
+  "comments": {
+   "v": 2,
+   "change_pct": 0.0
+  },
+  "reposts": {
+   "v": 0,
+   "change_pct": 0.0
+  },
+  "page_views": {
+   "v": 60,
+   "change_pct": 215.8
+  },
+  "unique_visitors": {
+   "v": 18,
+   "change_pct": 125.0
+  }
+ },
+ "errors": [],
+ "commentary": {
+  "vi": "fb_followers 120 → 120; fb_views 2339 → 2225; fb_interactions 102 → 102; fb_visits 162 → 158; ig_followers 61 → 61; ig_views 815 → 817; ig_reach 412 → 412; ig_interactions 43 → 45.",
+  "en": "fb_followers 120 → 120; fb_views 2339 → 2225; fb_interactions 102 → 102; fb_visits 162 → 158; ig_followers 61 → 61; ig_views 815 → 817; ig_reach 412 → 412; ig_interactions 43 → 45.",
+  "by": "template"
+ },
+ "commentary_input": {
+  "report": "Social media",
+  "summary": {
+   "today": {
+    "fb_followers": 120,
+    "fb_views": 2225,
+    "fb_interactions": 102,
+    "fb_visits": 158,
+    "ig_followers": 61,
+    "ig_views": 817,
+    "ig_reach": 412,
+    "ig_interactions": 45,
+    "yt_subscribers": 8,
+    "yt_views_28d": 50,
+    "li_followers": 140,
+    "li_impressions": 681,
+    "change_pct_vs_prior_28d": {
+     "fb_views": -10.0,
+     "fb_viewers": 55.5,
+     "fb_visits": -25.8,
+     "fb_interactions": 9.7,
+     "fb_video_3s": 20.3,
+     "ig_views": 28.7,
+     "ig_reach": 43.6,
+     "ig_interactions": 32.4,
+     "ig_profile_views": 33.3,
+     "li_impressions": -1.2,
+     "li_reactions": -8.0,
+     "li_comments": 0.0,
+     "li_reposts": 0.0,
+     "li_page_views": 215.8,
+     "li_unique_visitors": 125.0
+    }
+   },
+   "previous": {
+    "fb_followers": 120,
+    "fb_views": 2339,
+    "fb_interactions": 102,
+    "fb_visits": 162,
+    "ig_followers": 61,
+    "ig_views": 815,
+    "ig_reach": 412,
+    "ig_interactions": 43,
+    "yt_subscribers": 8,
+    "yt_views_28d": 50,
+    "li_followers": 140,
+    "li_impressions": 681,
+    "change_pct_vs_prior_28d": {
+     "fb_views": -6.7,
+     "fb_viewers": 59.4,
+     "fb_visits": -32.5,
+     "fb_interactions": 6.2,
+     "fb_video_3s": 8.4,
+     "ig_views": 20.6,
+     "ig_reach": 24.8,
+     "ig_interactions": 16.2,
+     "ig_profile_views": 30.8,
+     "li_impressions": -1.2,
+     "li_reactions": -8.0,
+     "li_comments": 0.0,
+     "li_reposts": 0.0,
+     "li_page_views": 215.8,
+     "li_unique_visitors": 125.0
+    }
+   },
+   "window": "2026-12-04 → 2026-12-31",
+   "collection_errors": []
+  }
+ },
+ "notes": {
+  "vi": "fb_followers 120 → 120; fb_views 2339 → 2225; fb_interactions 102 → 102; fb_visits 162 → 158; ig_followers 61 → 61; ig_views 815 → 817; ig_reach 412 → 412; ig_interactions 43 → 45.",
+  "en": "fb_followers 120 → 120; fb_views 2339 → 2225; fb_interactions 102 → 102; fb_visits 162 → 158; ig_followers 61 → 61; ig_views 815 → 817; ig_reach 412 → 412; ig_interactions 43 → 45."
+ }
+}
